@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-05-01"
+lastupdated: "2026-10-16"
 
 keywords: schematics command-line reference, schematics commands, schematics command-line, schematics reference, command-line
 
@@ -3231,6 +3231,9 @@ Find a summary of changes for each version of {{site.data.keyword.bpshort}} CLI 
 
 | Version | Release date | Changes |
 | ----- | ------- | -------------- |
+| 1.12.32 | 7 April 2026 | {{site.data.keyword.bpshort}} CLI plugin fixes an issue where the workspace pull latest command reset the template branch and folder. Includes security fixes for Prisma vulnerabilities. |
+| 1.12.31 | 24 March 2026 | {{site.data.keyword.bpshort}} CLI plugin updates the minimum required CLI version to 2.0.0, adds deprecation warnings for HPCS (KYOK), and fixes a nil pointer issue for the Chennai (in-che) region. |
+| 1.12.30 | 16 February 2026| {{site.data.keyword.bpshort}} CLI plugin supports targeting the Chennai (in-che) region. |
 | 1.12.29 | 27 October 2025 | {{site.data.keyword.bpshort}} CLI plugin introduces [multihost credentials](/docs/schematics?topic=schematics-sch-multihost-setup&interface=ui#sch-multihost-credentials) and [variables](/docs/schematics?topic=schematics-sch-multihost-setup&interface=ui#sch-multihost-variable) during the creation and update of inventories. This update streamlines the process of handling authentication details and configuration settings for numerous target systems, ensuring a more efficient and secure automation experience. |
 | 1.12.28 | 1 August 2025 | {{site.data.keyword.bpshort}} CLI plugin to update subnamespaces and subcommands in the metadata.|
 | 1.12.27 | 31 July 2025 | {{site.data.keyword.bpshort}} CLI plugin supports to target [Montreal (`ca-mon`) region](/docs/schematics?topic=schematics-schematics-cli-reference#schematics-create-action).|
