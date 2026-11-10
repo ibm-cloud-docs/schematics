@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-23"
+lastupdated: "2026-11-10"
 
-keywords: schematics 500 errors, schematics 5xx errors, schematics server error
+keywords: schematics 500 errors, schematics 5xx errors, schematics server error, ibm cloud schematics, 5xx http errors, apply action fails
 
 subcollection: schematics
 content-type: troubleshoot
@@ -13,8 +13,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why am I receiving 5xx HTTP errors?
+# Why am I receiving 5xx HTTP errors in {{site.data.keyword.bpshort}}?
 {: #server-errors}
+
+Troubleshoot 5xx HTTP errors, such as 500 server errors, that cause a {{site.data.keyword.bplong_notm}} apply action to fail when a backend service is unavailable.
+{: shortdesc}
 
 When you run a {{site.data.keyword.bpshort}} apply action, the action fails with 5xx HTTP errors such as in the following example: 
 {: tsSymptoms}

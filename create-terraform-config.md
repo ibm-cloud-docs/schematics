@@ -4,7 +4,7 @@ copyright:
   years: 2017, 2024
 lastupdated: "2024-01-29"
 
-keywords: terraform template guidelines, terraform config file guidelines, sample terraform files, terraform provider, terraform variables, terraform input variables, terraform template
+keywords: terraform template guidelines, terraform config file guidelines, sample terraform files, terraform provider, terraform variables, terraform input variables, terraform template, ibm cloud schematics, terraform best practices
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating Terraform templates
+# Creating Terraform templates for use with {{site.data.keyword.bpshort}}
 {: #create-tf-config}
 
-Learn how to create Terraform templates that are well-structured, reusable, and comprehensive.
+Learn how to create well-structured, reusable, and comprehensive Terraform templates, with provider, variable, and file guidelines for {{site.data.keyword.bplong_notm}}.
 {: shortdesc}
 
 A Terraform template consists of one or more Terraform configuration files that declare the state that you want to achieve for your {{site.data.keyword.cloud}} resources. To successfully work with your resources, you must [configure {{site.data.keyword.IBM_notm}} as your cloud provider](/docs/schematics?topic=schematics-create-tf-config#configure-provider) and [add resources to your Terraform configuration file](/docs/schematics?topic=schematics-create-tf-config#configure-resources). Optionally, you can use [input variables](/docs/schematics?topic=schematics-create-tf-config#configure-variables) to customize your resources.

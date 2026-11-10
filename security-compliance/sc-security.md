@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: dbaas data protection, tier 1 physical platforms, secure access control, data loss, corruption, byok, encryption, protection 
+keywords: dbaas data protection, tier 1 physical platforms, secure access control, data loss, corruption, byok, encryption, protection, ibm cloud schematics, schematics security, data protection, access control
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding security with Schematics
+# Understanding security and data protection in {{site.data.keyword.bpshort}}
 {: #security}
 
-Use the powerful tools of {{site.data.keyword.bplong}} to build and spin up your {{site.data.keyword.cloud_notm}} environment, automate cloud resource operations, install software, and run multitiered apps on your cloud resources. The {{site.data.keyword.bplong_notm}} also ensures that your data stays secure and protected.
+Learn how {{site.data.keyword.bplong_notm}} secures and protects your data and your {{site.data.keyword.cloud_notm}} environment, with access control, encryption, and bring your own key support.
 {: shortdesc}
+
+Use the powerful tools of {{site.data.keyword.bplong}} to build and spin up your {{site.data.keyword.cloud_notm}} environment, automate cloud resource operations, install software, and run multitiered apps on your cloud resources. The {{site.data.keyword.bplong_notm}} also ensures that your data stays secure and protected.
 
 {{site.data.keyword.bpshort}} is integrated with the {{site.data.keyword.compliance_short}} to help you manage security and compliance for your organization.
 

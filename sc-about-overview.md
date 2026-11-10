@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-23"
+lastupdated: "2026-11-10"
 
-keywords: schematics capabilities, schematics overview,
+keywords: schematics capabilities, schematics overview, ibm cloud schematics overview, infrastructure as code service, what is schematics
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# What is {{site.data.keyword.bpshort}}?
+# What is {{site.data.keyword.bplong_notm}} and how does it work?
 {: #learn-about-schematics} 
 
-{{site.data.keyword.bpshort}} is an {{site.data.keyword.cloud_notm}} service, that delivers [Infrastructure as Code](/docs/schematics?topic=schematics-infrastructure-as-code) (IaC) tools as a service. You can use the capabilities of {{site.data.keyword.bpshort}} to consistently deploy and manage your cloud infrastructure environments. From a single pane of glass, you can run end-to-end automation to build one or more stacks of cloud resources, manage their lifecycle, manage changes in their configurations, deploy your app workloads, and perform day-2 operations.
+Learn how {{site.data.keyword.bplong_notm}} delivers Infrastructure as Code tools as a service so that you can deploy and manage your {{site.data.keyword.cloud_notm}} cloud environments.
 {: shortdesc}
+
+{{site.data.keyword.bpshort}} is an {{site.data.keyword.cloud_notm}} service, that delivers [Infrastructure as Code](/docs/schematics?topic=schematics-infrastructure-as-code) (IaC) tools as a service. You can use the capabilities of {{site.data.keyword.bpshort}} to consistently deploy and manage your cloud infrastructure environments. From a single pane of glass, you can run end-to-end automation to build one or more stacks of cloud resources, manage their lifecycle, manage changes in their configurations, deploy your app workloads, and perform day-2 operations.
 
 ## IaC automation as-a-service
 {: #sc-IaCaas}

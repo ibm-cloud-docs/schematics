@@ -2,9 +2,9 @@
 
 copyright: 
   years: 2017, 2021
-lastupdated: "2026-04-23"
+lastupdated: "2026-11-10"
 
-keywords: access global catalog, catalog visibility, staging environment
+keywords: access global catalog, catalog visibility, staging environment, ibm cloud schematics, location based access, catalog location settings
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Location based access
+# Managing location based access to {{site.data.keyword.cloud_notm}} catalog
 {: #access-ibm-cloud-catalog}
+
+Restrict the {{site.data.keyword.bplong_notm}} resources that users in your account can see in the {{site.data.keyword.cloud_notm}} catalog by setting location filters in the catalog settings.
+{: shortdesc}
 
 ## Manage location settings in the catalog
 {: #configure-location}

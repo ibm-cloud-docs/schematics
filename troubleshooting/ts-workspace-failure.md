@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: workspace create failure, terraform error, terraform fails, workspace fails
+keywords: workspace create failure, terraform error, terraform fails, workspace fails, ibm cloud schematics, workspace creation fails, request entity too large
 
 subcollection: schematics
 
@@ -14,8 +14,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# I tried to create a workspace, why did it fail? 
+# Why did my {{site.data.keyword.bpshort}} workspace creation fail?
 {: #wks-failure}
+
+Troubleshoot {{site.data.keyword.bplong_notm}} workspace creation failures, such as the Request Entity Too Large error when you create a workspace from a tfstate file.
+{: shortdesc}
 
 Review the following sections to help debugging `workspace new` failures. 
 

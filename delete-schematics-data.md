@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: schematics objects, delete schematics objects,  schematics object backup
+keywords: schematics objects, delete schematics objects, schematics object backup, ibm cloud schematics, delete data, soft delete, cloud object storage
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting {{site.data.keyword.bpshort}} data
+# Deleting your {{site.data.keyword.bpshort}} data and objects from {{site.data.keyword.cloud_notm}}
 {: #delete-schematics-data-intro}
+
+Learn how {{site.data.keyword.bplong_notm}} soft deletes and hard deletes your data in Cloud Object Storage, and how long backup copies are kept before they are purged.
+{: shortdesc}
 
 {{site.data.keyword.bplong}} stores your data in a highly available and secure environment. All your data such as automation code, input configuration data, input credentials, and the runtime data are stored in {{site.data.keyword.cos_short}}. This data-at-rest is encrypted using AES GCM 256 with an envelope encryption technique. As the {{site.data.keyword.cloud_notm}} account owner, you can control access to the {{site.data.keyword.bplong}} objects in your account. You can choose to delete your data, by using the {{site.data.keyword.bpshort}} API, UI, or CLI as described.
 

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-11-10"
 
-keywords: schematics agent deploying, deploying agent, agent deploy, command-line, api, ui
+keywords: schematics agent deploying, deploying agent, agent deploy, command-line, api, ui, ibm cloud schematics, update agent, agent version
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating agents
+# Updating your {{site.data.keyword.bpshort}} agent to a new version
 {: #update-agent-overview}
 
-Update an agent configuration in the currently selected {{site.data.keyword.bpshort}} region to work directly in your cloud infrastructure. Updating an agent does not validate or deploy your agent. Select the agent version to update. You can analyze the activity logs and recover the update.
+Update an agent configuration in the selected {{site.data.keyword.bplong_notm}} region. Updating an agent does not validate or deploy it, and you can review activity logs.
 {: shortdesc}
+
+Update an agent configuration in the currently selected {{site.data.keyword.bpshort}} region to work directly in your cloud infrastructure. Updating an agent does not validate or deploy your agent. Select the agent version to update. You can analyze the activity logs and recover the update.
 
 Following are the scenarios that you must use agent upgrade.
 

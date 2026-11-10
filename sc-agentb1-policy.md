@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: schematics agent, agent policy, policies
+keywords: schematics agent, agent policy, policies, ibm cloud schematics, agent assignment policy, agent policy cli
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Working with agent policies
+# Working with {{site.data.keyword.bpshort}} agent assignment policies
 {: #policy-manage}
+
+Create agent assignment policies in {{site.data.keyword.bplong_notm}} that tell {{site.data.keyword.bpshort}} which agent runs the jobs for a specific workspace, action, or network zone.
+{: shortdesc}
 
 Agent (assignment) policies tell {{site.data.keyword.bpshort}} which agent to use to run workspace and action jobs in a specific network zone. Each agent has one or more policies associated with it to identify the workspace and action jobs that are run on the agent. For example agents may exist in and jobs can be executed in the following isolated zones:
 
@@ -21,7 +24,6 @@ Agent (assignment) policies tell {{site.data.keyword.bpshort}} which agent to us
 - VPC zones for the application layer, data layer, management layer
 - cloud-vendors or on-premises
 - departmental zones in your organization such as `HR`, `Finance`, `Manufacturing`
-{: shortdesc}
 
 Only a single policy can be associated with a workspace or action. Policy creation fails if there is an existing policy that targets the same workspaces or actions.  
 

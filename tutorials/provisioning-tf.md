@@ -4,7 +4,7 @@ copyright:
   years: 2017, 2024
 lastupdated: "2024-10-15"
 
-keywords: provisioning terraform template, provision terraform template using Schematics, terraform template with {{site.data.keyword.bpfull_notm}}, provisioning terraform template using CLI
+keywords: provisioning terraform template, provision terraform template using Schematics, terraform template with {{site.data.keyword.bpfull_notm}}, provisioning terraform template using CLI, ibm cloud schematics, ibm cloud kubernetes service, vpc cluster, terraform tutorial
 
 subcollection: schematics
 
@@ -17,14 +17,16 @@ completion-time: 60m
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating an {{site.data.keyword.containerlong_notm}} cluster on VPC infrastructure
+# Creating an {{site.data.keyword.containerlong_notm}} cluster on VPC
 {: #provisioning-terraform-template}
+
+Use an IBM provided Terraform template with {{site.data.keyword.bplong_notm}} to create a Kubernetes Service cluster on VPC and bind it to a Cloud Object Storage instance.
+{: shortdesc}
 {: toc-content-type="tutorial"}
 {: toc-services="schematics, containers, key-protect"}
 {: toc-completion-time="60m"}
 
 Use one of the {{site.data.keyword.IBM}} provided templates to create an {{site.data.keyword.containerlong}} cluster in a Virtual Private Cloud (VPC). Then, you bind the cluster to an {{site.data.keyword.cos_full}} service instance.
-{: shortdesc}
 
 ## Description
 {: #provisioning-desc}

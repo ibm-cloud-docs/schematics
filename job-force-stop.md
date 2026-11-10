@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: job stop, schematics interrupt force stop, terminate, force stop
+keywords: job stop, schematics interrupt force stop, terminate, force stop, ibm cloud schematics, stop job, terminate job
 
 subcollection: schematics
 
@@ -12,13 +12,15 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Stopping or terminating running jobs
+# Stopping or terminating running {{site.data.keyword.bpshort}} jobs
 {: #interrupt-job}
+
+Stop, force-stop, or terminate a running {{site.data.keyword.bplong_notm}} job by choosing the option that matches the immediacy and impact that you need.
+{: shortdesc}
 
 After invoking a workspace job, like a `plan`, an `apply`, or a `destroy`, you may want to stop the running job, or to stop the provisioning of resources. When stopping, or canceling a long running job, it is advisable to first check the job logs to determine whether the job is actually stuck and needs stopping, or if it is performing long running operations that are taking time to complete.
 
 {{site.data.keyword.bpshort}} provides a number of options to allows users to `(gracefully) stop`, `force-stop`, or `terminate` the running job in order of immediacy and impact of the stop operation.
-{: shortdesc}
 
 ## Stop job types
 {: #interrupt-types}

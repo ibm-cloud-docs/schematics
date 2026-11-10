@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics resource group not found, schematics resource crn error, schematics resource crn not found
+keywords: schematics resource group not found, schematics resource crn error, schematics resource crn not found, ibm cloud schematics, schematics_resource_crn, required variable error
 
 subcollection: schematics
 content-type: troubleshoot
@@ -13,8 +13,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# How can I provide value for the `schematics_resource_crn` variable?
+# How do I fix the missing `schematics_resource_crn` variable?
 {: #agent-crn-not-found}
+
+Troubleshoot the no value for required variable error that occurs when a {{site.data.keyword.bplong_notm}} plan or apply cannot find the schematics_resource_crn value.
+{: shortdesc}
 
 When you run an {{site.data.keyword.bplong_notm}} plan or apply action during {{site.data.keyword.bpshort}} infrastructure workspace setup, the resource group that you try to retrieve by using the `{{site.data.keyword.bpshort}}_resource_crn` cannot be found. Following error are received.
 {: tsSymptoms}

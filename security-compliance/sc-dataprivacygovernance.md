@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: data privacy, move data from eu to us, transfer personal data outside eu
+keywords: data privacy, move data from eu to us, transfer personal data outside eu, ibm cloud schematics, governance, data processing addendum
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Data privacy and governance
+# Understanding data privacy and governance in {{site.data.keyword.bpshort}}
 {: #data-privacy-and-governance}
+
+Learn how {{site.data.keyword.bplong_notm}} handles data privacy, the IBM Data Processing Addendum (DPA), and how personal data is processed and transferred.
+{: shortdesc}
 
 {{site.data.keyword.bplong}} provides powerful tools to automate your cloud infrastructure provisioning and management process, the configuration and operation of your cloud resources, and the deployment of your app workloads. {{site.data.keyword.bplong_notm}} allows clients to locate data in multiple supported {{site.data.keyword.cloud}} regions. By providing clients with data mobility to serve the local needs of clients, {{site.data.keyword.IBM}}, and {{site.data.keyword.bpshort}} take data privacy and governance seriously.
 

@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics agent displaying, displaying agent, agent displaying, command-line, api, ui
+keywords: schematics agent displaying, displaying agent, agent displaying, command-line, api, ui, ibm cloud schematics, display agent, list agents
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Displaying agents
+# Displaying {{site.data.keyword.bpshort}} agents and agent details
 {: #display-agentb1-overview}
 
-You can view an agent by using the agent ID to retrieve the detailed configuration information. You can also list all the agents that are created in your account.
+View the detailed configuration of a {{site.data.keyword.bplong_notm}} agent by its agent ID, or list all of the agents that you created in your {{site.data.keyword.cloud_notm}} account.
 {: shortdesc}
 
 ## Displaying the agents through UI

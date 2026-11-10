@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-10-29"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics CLI, schematics command-line, schematics commands, terraform commands, terraform CLI, setting up schematics CLI, cli
+keywords: schematics CLI, schematics command-line, schematics commands, terraform commands, terraform CLI, setting up schematics CLI, cli, ibm cloud schematics, schematics cli plug-in, install command-line
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up the CLI
+# Setting up the {{site.data.keyword.bpshort}} CLI plug-in to automate {{site.data.keyword.cloud_notm}}
 {: #setup-cli}
+
+Install the {{site.data.keyword.cloud_notm}} command-line and the {{site.data.keyword.bplong_notm}} plug-in to automate infrastructure provisioning, resource configuration, and app deployment.
+{: shortdesc}
 
 Use the {{site.data.keyword.bplong_notm}} command-line plug-in to automate the infrastructure provisioning process, the configuration of your resources, and the deployment of app workloads. The {{site.data.keyword.bpfull}} command-line supports the following platform architectures:
 

@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-05-23"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics use cases, how does schematics work, why use schematics, use cases
+keywords: schematics use cases, how does schematics work, why use schematics, use cases, ibm cloud schematics, infrastructure automation
 
 subcollection: schematics
 
@@ -12,13 +12,15 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding {{site.data.keyword.bpshort}} use cases 
+# Understanding {{site.data.keyword.bpshort}} use cases for {{site.data.keyword.cloud_notm}} automation
 {: #how-it-works}
+
+Review use cases to learn how {{site.data.keyword.bplong_notm}} automates your infrastructure, service, and application stacks in {{site.data.keyword.cloud_notm}} with Terraform and Ansible.
+{: shortdesc}
 {: help}
 {: support}
 
 Choose among the following use cases to learn how {{site.data.keyword.bpshort}} automates your infrastructure, service, and application stacks in {{site.data.keyword.cloud_notm}}.
-{: shortdesc}
 
 - [Infrastructure deployments with {{site.data.keyword.bpshort}} workspaces](#how-to-workspaces)
 - [Configuration management with {{site.data.keyword.bpshort}} actions](#how-to-actions)

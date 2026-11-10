@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-10-30"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics actions, actions, schematics
+keywords: schematics actions, actions, schematics, ibm cloud schematics, ansible as a service, configuration management
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.bpshort}} actions
+# Understanding {{site.data.keyword.bpshort}} actions for Ansible automation
 {: #sc-actions}
 
-{{site.data.keyword.bpshort}} actions delivers Ansible-as-a-Service capabilities for you to automate configuration and management of your {{site.data.keyword.cloud_notm}} environment, and deploy complex multi tier apps to your cloud infrastructure.
+Learn how {{site.data.keyword.bplong_notm}} actions deliver Ansible-as-a-Service to automate configuration and deploy multitier apps to your {{site.data.keyword.cloud_notm}} infrastructure.
 {: shortdesc}
 
 To get started with [Configuration Management](/docs/schematics?topic=schematics-schematics-open-projects#sc-iac-cm) with Ansible in {{site.data.keyword.bpshort}}, see [Getting started tutorial](/docs/schematics?topic=schematics-getting-started-ansible).

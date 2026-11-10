@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-11-10"
 
-keywords: schematics whats new?, schematics features and enhancements, schematics releases
+keywords: schematics whats new?, schematics features and enhancements, schematics releases, ibm cloud schematics, release notes, whats new, documentation updates
 
 subcollection: schematics
 
@@ -14,10 +14,10 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Release notes
+# Release notes and updates for {{site.data.keyword.bplong_notm}}
 {: #schematics-relnotes}
 
-Use the release notes to learn about the current changes to the {{site.data.keyword.bplong}} documentation are grouped month-wise.
+Review the monthly release notes to learn about the latest {{site.data.keyword.bplong_notm}} features, enhancements, and documentation changes for the service.
 {: shortdesc}
 
 {{site.data.keyword.bplong_notm}} is deprecating older versions of Terraform and introducing support for newer Terraform version. For more information, see the [Schematics Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase) and the [Deprecation Schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).

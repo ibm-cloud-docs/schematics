@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: schematics agent deploying, deploying agent, agent deploy, command-line, api, ui
+keywords: schematics agent deploying, deploying agent, agent deploy, command-line, api, ui, ibm cloud schematics, deploy agent, agent registration, private network
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deploying agents
+# Deploying a {{site.data.keyword.bpshort}} agent to your private network
 {: #deploy-agent-overview}
 
-Create an agent registration in the selected {{site.data.keyword.bplong}} region to work directly in your cloud infrastructure on private network or isolated network zones.
+Create an agent registration in the selected {{site.data.keyword.bplong_notm}} region so that your jobs can work directly in your private network or isolated network zones.
 {: shortdesc}
 
 Follow the steps to create and deploy an agent.

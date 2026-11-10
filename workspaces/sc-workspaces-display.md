@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-11-04"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics
+keywords: schematics workspaces, workspaces, schematics, ibm cloud schematics, list workspaces, workspace details
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Displaying workspaces
+# Displaying {{site.data.keyword.bpshort}} workspaces and workspace details
 {: #sch-display-wks}
 
-List the workspaces in your {{site.data.keyword.cloud}} account and optionally, show the details for your workspace.
+List the workspaces in your {{site.data.keyword.cloud_notm}} account and show the details for a {{site.data.keyword.bplong_notm}} workspace by using the console, the CLI, or the API.
 {: shortdesc}
 
 {{site.data.keyword.bplong_notm}} is deprecating older versions of Terraform and introducing support for newer Terraform version. For more information, see the [Schematics Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase) and the [Deprecation Schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).

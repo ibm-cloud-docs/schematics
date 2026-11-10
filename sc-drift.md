@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: schematics drifting, drift, infrastructure as code, schematics workspace drift
+keywords: schematics drifting, drift, infrastructure as code, schematics workspace drift, ibm cloud schematics, detect drift, terraform state, workspace drift
 
 subcollection: schematics
 
@@ -12,13 +12,15 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Detecting drift in workspaces
+# Detecting drift in your {{site.data.keyword.bpshort}} workspaces
 {: #drift-note}
+
+Detect drift in {{site.data.keyword.bplong_notm}} workspaces, which occurs when changes made outside Terraform leave your state file out of sync with deployed resources.
+{: shortdesc}
 
 {{site.data.keyword.bplong}} enables users to deploy, manage, and manipulate infrastructure resources with Terraform based workspaces using `declarative` Infrastructure as Code (IaC) concepts. However, when a Terraform config is deployed and resources are created, it does not mean that the resources stay as declared by the config. Any change in the infrastructure state is called `drift`. It occurs when your deployed infrastructure differs from the wanted (declarative) state defined by your template configuration.
 
 Drift can occur for many reasons. The most frequent cause is changes made to your infrastructure manually outside of Terraform automation. The Terraform state file of your deployed workspace is then no longer synchronized with your deployed infrastructure resources, and the workspace is said to be in drift.
-{: shortdesc}
 
 Drift can happen for many reasons within the context of your configuration:
 

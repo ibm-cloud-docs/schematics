@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: schematics faqs, infrastructure as code, iac, schematics faq,
+keywords: schematics faqs, infrastructure as code, iac, schematics faq, ibm cloud schematics, general questions
 
 subcollection: schematics
 
@@ -14,10 +14,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# General FAQs
+# General FAQs about {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}} and how it works
 {: #general-faq}
 
-Answers to common questions about the {{site.data.keyword.bplong_notm}} are classified into the following section.
+Find answers to common questions about {{site.data.keyword.bplong_notm}} and how the service works, grouped into sections to help you quickly find what you need.
 {: shortdesc}
 
 ## What is {{site.data.keyword.bplong_notm}} and how does it work?

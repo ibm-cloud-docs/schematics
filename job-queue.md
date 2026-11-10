@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics job queue, job queue process, pending queue, schematics pending queue
+keywords: schematics job queue, job queue process, pending queue, schematics pending queue, ibm cloud schematics, job queue, pending jobs, job scheduling
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Job execution and queuing 
+# Understanding {{site.data.keyword.bpshort}} job execution and queuing
 {: #job-queue-process}
+
+Learn how {{site.data.keyword.bplong_notm}} queues and schedules jobs on a shared service queue, and why your jobs might wait before they run in a region.
+{: shortdesc}
 
 ## About the {{site.data.keyword.bpshort}} job queue
 {: #about-job-queue}

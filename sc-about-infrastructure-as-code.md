@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-03-03"
+lastupdated: "2026-11-10"
 
-keywords: iac, infrastructure, infrastructure as code, terraform, ansible
+keywords: iac, infrastructure, infrastructure as code, terraform, ansible, ibm cloud schematics, infrastructure as code explained, what is iac
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# What is Infrastructure as Code?
+# What is Infrastructure as Code in {{site.data.keyword.bpshort}}?
 {: #infrastructure-as-code}
 
-In simple terms, Infrastructure as Code (IaC) is using code to manage and provision infrastructure (networks, virtual machines, load-balancers, clusters, services and connection topology) in a descriptive model instead of manual processes.
+Learn what Infrastructure as Code (IaC) is, how it replaces manual processes with code, and how {{site.data.keyword.bplong_notm}} uses IaC to provision {{site.data.keyword.cloud_notm}} resources.
 {: shortdesc}
 
 With IaC, configuration files define your infrastructure, which also makes it easier to edit, share, and reuse configurations. By codifying your infrastructure, you provision the same environment every time avoiding undocumented, ad hoc configuration changes.

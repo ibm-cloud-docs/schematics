@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-29"
+lastupdated: "2026-11-10"
 
-keywords: byok and kyok, schematics byok, schematics kyok, key management service
+keywords: byok and kyok, schematics byok, schematics kyok, key management service, ibm cloud schematics, data encryption, byok, kyok, key management
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Securing your data with encryption
+# Securing your {{site.data.keyword.bpshort}} data with encryption
 {: #secure-data}
 
-Review what data is stored and encrypted when you use {{site.data.keyword.bplong_notm}}, and how you can delete any stored user data.
+Review what data {{site.data.keyword.bplong_notm}} stores and encrypts, how you can protect it with your own encryption keys, and how you can delete any stored user data.
 {: shortdesc}
 
 To ensure that you can securely manage your data when you use {{site.data.keyword.bpshort}}, it is important to know what data is stored and encrypted and how you can delete any stored data. Data encryption is performed with keys managed by {{site.data.keyword.keymanagementserviceshort}} or {{site.data.keyword.hscrypto}}.

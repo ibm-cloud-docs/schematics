@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics license, schematics notices, schematics license notices
+keywords: schematics license, schematics notices, schematics license notices, ibm cloud schematics, cloud documentation, creative commons licenses
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.bpshort}} notices
+# Understanding {{site.data.keyword.bpshort}} notices in IBM Cloud documentation
 {: #schematics-notices}
 
-The following notices are included in this document:
+Learn about the various notices included in IBM Cloud {{site.data.keyword.bpshort}} documentation, including Creative Commons licenses and their implications.
 {: shortdesc}
+
+The following notices are included in this document:
 
 - [CC-BY-3.0](#CC-BY-3.0)
 - [CC-BY-4.0](#CC-BY-4.0)

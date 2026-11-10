@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: schematics faqs, infrastructure as code, iac, schematics workspaces faq, workspaces faq
+keywords: schematics faqs, infrastructure as code, iac, schematics workspaces faq, workspaces faq, ibm cloud schematics, terraform faq
 
 subcollection: schematics
 
@@ -14,10 +14,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Terraform
+# Terraform and workspaces FAQs for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}
 {: #workspaces-faq}
 
-Answers to common questions about the {{site.data.keyword.bplong_notm}} workspaces are classified into the following section.
+Find answers to common questions about {{site.data.keyword.bplong_notm}} workspaces and Terraform, grouped into sections to help you quickly find what you need.
 {: shortdesc}
 
 ## Does {{site.data.keyword.bpfull_notm}} support multiple Terraform provider versions?

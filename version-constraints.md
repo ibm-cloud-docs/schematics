@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-14"
+lastupdated: "2026-11-10"
 
-keywords: schematics utilities, commands and utilities, utilities, jobs
+keywords: schematics utilities, commands and utilities, utilities, jobs, ibm cloud schematics, version constraints, terraform provider version, ansible version
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Specifying version constraints
+# Specifying version constraints in {{site.data.keyword.bpshort}} workspaces
 {: #version-constraints}
 
-Use version constraints to declare the Terraform, Terraform provider, or Ansible version that you want to use for your Terraform template, or Ansible playbook.
+Use version constraints in {{site.data.keyword.bplong_notm}} to declare the Terraform, Terraform provider, or Ansible version that your template or playbook uses.
 {: shortdesc}
 
 {{site.data.keyword.bpshort}} concurrently supports multiple images that each package a specific version of the {{site.data.keyword.cloud_notm}} Provider plug-in, other Terraform providers, such as the REST API provider, and the Ansible executable. Each image is built, tested, and verified by {{site.data.keyword.cloud_notm}}. Included Terraform provider versions are tested and packaged for a specific Terraform CLI version.

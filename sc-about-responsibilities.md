@@ -4,7 +4,7 @@ copyright:
   years: 2020, 2022
 lastupdated: "2022-06-27"
 
-keywords: schematics , hybrid, multi-cloud, RACI
+keywords: schematics, hybrid, multi-cloud, RACI, ibm cloud schematics, shared responsibilities, terms and conditions
 
 subcollection: schematics 
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Your responsibilities when using {{site.data.keyword.bpshort}} 
+# Understanding your responsibilities when using {{site.data.keyword.bpshort}}
 {: #sc-responsibilities}
 
-Learn about the management responsibilities and terms and conditions that you have when you use {{site.data.keyword.bplong}}. For a high-level view of the service types in {{site.data.keyword.cloud_notm}} and the breakdown of responsibilities between you as the client and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
+Learn about your management responsibilities and the terms and conditions that apply when you use {{site.data.keyword.bplong_notm}}, and how they compare with IBM.
 {: shortdesc}
+
+Learn about the management responsibilities and terms and conditions that you have when you use {{site.data.keyword.bplong}}. For a high-level view of the service types in {{site.data.keyword.cloud_notm}} and the breakdown of responsibilities between you as the client and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).
 
 Review the following sections for the specific responsibilities for you and for {{site.data.keyword.IBM_notm}} when you use {{site.data.keyword.bplong_notm}}. For the overall terms of use, see [{{site.data.keyword.cloud_notm}} Terms and Notices](/docs/overview?topic=overview-terms#agreementterms). For responsibilities that you have for other {{site.data.keyword.cloud_notm}} services that you use with {{site.data.keyword.bpshort}}, refer to the documentation of those services, such as [{{site.data.keyword.openshiftlong_notm}} responsibilities](/docs/openshift?topic=openshift-responsibilities_iks).
 

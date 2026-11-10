@@ -28,11 +28,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 [Getting started with {{site.data.keyword.bplong_notm}}](/docs/schematics?topic=schematics-getting-started#getting-started)
 
 
-## What is {{site.data.keyword.bpshort}}?
-{: #sitemap_what_is_}
+## What is {{site.data.keyword.bplong_notm}} and how does it work?
+{: #sitemap_what_is_and_how_does_it_work}
 
 
-[What is {{site.data.keyword.bpshort}}?](/docs/schematics?topic=schematics-learn-about-schematics#learn-about-schematics)
+[What is {{site.data.keyword.bplong_notm}} and how does it work?](/docs/schematics?topic=schematics-learn-about-schematics#learn-about-schematics)
 
 * [IaC automation as-a-service](/docs/schematics?topic=schematics-learn-about-schematics#sc-IaCaas)
 
@@ -47,11 +47,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Benefits of using Schematics](/docs/schematics?topic=schematics-learn-about-schematics#sc-benefits)
 
 
-## What is Infrastructure as Code?
-{: #sitemap_what_is_infrastructure_as_code}
+## What is Infrastructure as Code in {{site.data.keyword.bpshort}}?
+{: #sitemap_what_is_infrastructure_as_code_in_}
 
 
-[What is Infrastructure as Code?](/docs/schematics?topic=schematics-infrastructure-as-code#infrastructure-as-code)
+[What is Infrastructure as Code in {{site.data.keyword.bpshort}}?](/docs/schematics?topic=schematics-infrastructure-as-code#infrastructure-as-code)
 
 * [Benefits of Infrastructure as Code](/docs/schematics?topic=schematics-infrastructure-as-code#iac-benefits)
 
@@ -78,11 +78,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Next steps](/docs/schematics?topic=schematics-infrastructure-as-code#iac-nextsteps)
 
 
-## Choosing your IaC tool
-{: #sitemap_choosing_your_iac_tool}
+## Choosing an Infrastructure as Code tool in {{site.data.keyword.bpshort}}
+{: #sitemap_choosing_an_infrastructure_as_code_tool_in_}
 
 
-[Choosing your IaC tool](/docs/schematics?topic=schematics-schematics-open-projects#schematics-open-projects)
+[Choosing an Infrastructure as Code tool in {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-schematics-open-projects#schematics-open-projects)
 
 * [What is Provisioning?](/docs/schematics?topic=schematics-schematics-open-projects#sc-iac-provisioning)
 
@@ -95,11 +95,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Next steps](/docs/schematics?topic=schematics-schematics-open-projects#nextsteps-technologies)
 
 
-## Understanding {{site.data.keyword.bpshort}} use cases
-{: #sitemap_understanding_use_cases}
+## Understanding {{site.data.keyword.bpshort}} use cases for {{site.data.keyword.cloud_notm}} automation
+{: #sitemap_understanding_use_cases_for_automation}
 
 
-[Understanding {{site.data.keyword.bpshort}} use cases](/docs/schematics?topic=schematics-how-it-works#how-it-works)
+[Understanding {{site.data.keyword.bpshort}} use cases for {{site.data.keyword.cloud_notm}} automation](/docs/schematics?topic=schematics-how-it-works#how-it-works)
 
 * [Infrastructure deployment with {{site.data.keyword.bpshort}} workspaces](/docs/schematics?topic=schematics-how-it-works#how-to-workspaces)
 
@@ -108,11 +108,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Software deployments with IBM-provided templates](/docs/schematics?topic=schematics-how-it-works#how-to-software)
 
 
-## {{site.data.keyword.bpshort}} architecture
-{: #sitemap__architecture}
+## Understanding {{site.data.keyword.bpshort}} architecture and workload isolation
+{: #sitemap_understanding_architecture_and_workload_isolation}
 
 
-[{{site.data.keyword.bpshort}} architecture](/docs/schematics?topic=schematics-compute-isolation#compute-isolation)
+[Understanding {{site.data.keyword.bpshort}} architecture and workload isolation](/docs/schematics?topic=schematics-compute-isolation#compute-isolation)
 
 * [Architectural flow](/docs/schematics?topic=schematics-compute-isolation#basic-architecture)
 
@@ -168,11 +168,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Next steps](/docs/schematics?topic=schematics-bp-secure-objects#bp-security-next-steps)
 
 
-## Release notes
-{: #sitemap_release_notes}
+## Release notes and updates for {{site.data.keyword.bplong_notm}}
+{: #sitemap_release_notes_and_updates_for_}
 
 
-[Release notes](/docs/schematics?topic=schematics-schematics-relnotes#schematics-relnotes)
+[Release notes and updates for {{site.data.keyword.bplong_notm}}](/docs/schematics?topic=schematics-schematics-relnotes#schematics-relnotes)
 
 * [August 2026](/docs/schematics?topic=schematics-schematics-relnotes#August-2026)
 
@@ -1069,7 +1069,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [What's next?](/docs/schematics?topic=schematics-getting-started-ansible#ansible-whats-next)
 
-[Software deployment in {{site.data.keyword.bplong_notm}}](/docs/schematics?topic=schematics-get-started-software#get-started-software)
+[Deploying software with {{site.data.keyword.bplong_notm}} templates](/docs/schematics?topic=schematics-get-started-software#get-started-software)
 
 * [Before you begin](/docs/schematics?topic=schematics-get-started-software#vsi-postgres-prereq)
 
@@ -1078,11 +1078,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [What's next?](/docs/schematics?topic=schematics-get-started-software#whats-next)
 
 
-## Creating an {{site.data.keyword.containerlong_notm}} cluster on VPC infrastructure
-{: #sitemap_creating_an_cluster_on_vpc_infrastructure}
+## Creating an {{site.data.keyword.containerlong_notm}} cluster on VPC
+{: #sitemap_creating_an_cluster_on_vpc}
 
 
-[Creating an {{site.data.keyword.containerlong_notm}} cluster on VPC infrastructure](/docs/schematics?topic=schematics-provisioning-terraform-template#provisioning-terraform-template)
+[Creating an {{site.data.keyword.containerlong_notm}} cluster on VPC](/docs/schematics?topic=schematics-provisioning-terraform-template#provisioning-terraform-template)
 
 * [Description](/docs/schematics?topic=schematics-provisioning-terraform-template#provisioning-desc)
 
@@ -1177,13 +1177,13 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_configuring_the_cli_and_api}
 
 
-[Setting up the API](/docs/schematics?topic=schematics-setup-api#setup-api)
+[Setting up the {{site.data.keyword.bpshort}} API to automate {{site.data.keyword.cloud_notm}}](/docs/schematics?topic=schematics-setup-api#setup-api)
 
 * [Working with the {{site.data.keyword.bpshort}} API](/docs/schematics?topic=schematics-setup-api#cs_api)
 
 * [Refreshing {{site.data.keyword.cloud_notm}} IAM access tokens and obtaining new tokens with the API](/docs/schematics?topic=schematics-setup-api#api_refresh)
 
-[Setting up the CLI](/docs/schematics?topic=schematics-setup-cli#setup-cli)
+[Setting up the {{site.data.keyword.bpshort}} CLI plug-in to automate {{site.data.keyword.cloud_notm}}](/docs/schematics?topic=schematics-setup-cli#setup-cli)
 
 * [Installing the {{site.data.keyword.cloud_notm}} command-line](/docs/schematics?topic=schematics-setup-cli#install-schematics-cli)
 
@@ -1198,7 +1198,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_working_with_ansible}
 
 
-[{{site.data.keyword.bpshort}} actions](/docs/schematics?topic=schematics-sc-actions#sc-actions)
+[Understanding {{site.data.keyword.bpshort}} actions for Ansible automation](/docs/schematics?topic=schematics-sc-actions#sc-actions)
 
 * [{{site.data.keyword.bpshort}} actions overview](/docs/schematics?topic=schematics-sc-actions#sc-actions-overview)
 
@@ -1212,7 +1212,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Installing roles from Ansible Galaxy](/docs/schematics?topic=schematics-ansible-roles-galaxy#requirements-file)
 
-[Creating an Ansible playbook](/docs/schematics?topic=schematics-create-playbook#create-playbook)
+[Creating an Ansible playbook for {{site.data.keyword.bpshort}} actions](/docs/schematics?topic=schematics-create-playbook#create-playbook)
 
 * [Referencing Ansible collections in your playbook](/docs/schematics?topic=schematics-create-playbook#schematics-collections)
 
@@ -1244,7 +1244,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-action-working-update&interface=api#action-working-update-nextsteps)
 
-[Deleting {{site.data.keyword.bpshort}} action](/docs/schematics?topic=schematics-delete-ansible-actions#delete-ansible-actions)
+[Deleting a {{site.data.keyword.bpshort}} action and its Ansible playbook data](/docs/schematics?topic=schematics-delete-ansible-actions#delete-ansible-actions)
 
 * [Deleting an action by using Console](/docs/schematics?topic=schematics-delete-ansible-actions&interface=ui#create-action-working-ui)
 
@@ -1321,14 +1321,14 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [State diagram flow](/docs/schematics?topic=schematics-action-state-diagram#state-diagram-flow)
 
-[Reviewing actions job](/docs/schematics?topic=schematics-action-jobs#action-jobs)
+[Reviewing {{site.data.keyword.bpshort}} action job details and Ansible logs](/docs/schematics?topic=schematics-action-jobs#action-jobs)
 
 
 ## Working with Extensions
 {: #sitemap_working_with_extensions}
 
 
-[{{site.data.keyword.bpshort}} agents](/docs/schematics?topic=schematics-agent-about-intro#agent-about-intro)
+[Understanding {{site.data.keyword.bpshort}} agents for private infrastructure](/docs/schematics?topic=schematics-agent-about-intro#agent-about-intro)
 
 * [{{site.data.keyword.bpshort}} Agent overview](/docs/schematics?topic=schematics-agent-about-intro#about-agentb1-architecture)
 
@@ -1338,7 +1338,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-agent-about-intro#nextsteps-agentb1-arch)
 
-[Preparing for agent deployment](/docs/schematics?topic=schematics-plan-agent-overview#plan-agent-overview)
+[Preparing for {{site.data.keyword.bpshort}} agent deployment on Kubernetes](/docs/schematics?topic=schematics-plan-agent-overview#plan-agent-overview)
 
 * [Planning agent network access and configuration](/docs/schematics?topic=schematics-plan-agent-overview#agentb1-network-config)
 
@@ -1356,7 +1356,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-agent-infrastructure-overview#nextsteps-agent-infra)
 
-[Deploying agents](/docs/schematics?topic=schematics-deploy-agent-overview#deploy-agent-overview)
+[Deploying a {{site.data.keyword.bpshort}} agent to your private network](/docs/schematics?topic=schematics-deploy-agent-overview#deploy-agent-overview)
 
 * [Before you begin](/docs/schematics?topic=schematics-deploy-agent-overview#deploy-prereq)
 
@@ -1378,7 +1378,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-deploy-agent-overview&interface=terraform#agent-create-nextsteps)
 
-[Displaying agents](/docs/schematics?topic=schematics-display-agentb1-overview#display-agentb1-overview)
+[Displaying {{site.data.keyword.bpshort}} agents and agent details](/docs/schematics?topic=schematics-display-agentb1-overview#display-agentb1-overview)
 
 * [Displaying the agents through UI](/docs/schematics?topic=schematics-display-agentb1-overview&interface=ui#display-agentb1-get-ui)
 
@@ -1392,7 +1392,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-display-agentb1-overview&interface=terraform#agent-delete-nextsteps)
 
-[Updating agents](/docs/schematics?topic=schematics-update-agent-overview#update-agent-overview)
+[Updating your {{site.data.keyword.bpshort}} agent to a new version](/docs/schematics?topic=schematics-update-agent-overview#update-agent-overview)
 
 * [Before you begin](/docs/schematics?topic=schematics-update-agent-overview#update-prereq)
 
@@ -1408,7 +1408,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-update-agent-overview&interface=api#agent-update-nextsteps)
 
-[Deleting an agent](/docs/schematics?topic=schematics-delete-agent-overview#delete-agent-overview)
+[Deleting a {{site.data.keyword.bpshort}} agent from your Kubernetes cluster](/docs/schematics?topic=schematics-delete-agent-overview#delete-agent-overview)
 
 * [Deleting an agent through UI](/docs/schematics?topic=schematics-delete-agent-overview&interface=ui#delete-agentb1-ui)
 
@@ -1423,7 +1423,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_using_agents}
 
 
-[Working with agent policies](/docs/schematics?topic=schematics-policy-manage#policy-manage)
+[Working with {{site.data.keyword.bpshort}} agent assignment policies](/docs/schematics?topic=schematics-policy-manage#policy-manage)
 
 * [Creating an agent policy using the UI](/docs/schematics?topic=schematics-policy-manage&interface=ui#agentb1-createpolicy-ui)
 
@@ -1461,7 +1461,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-policy-manage&interface=api#agent-policy-nextsteps)
 
-[Agent and Kubernetes configuration](/docs/schematics?topic=schematics-configure-k8s-cluster#configure-k8s-cluster)
+[Configuring the {{site.data.keyword.bpshort}} agent on a Kubernetes cluster](/docs/schematics?topic=schematics-configure-k8s-cluster#configure-k8s-cluster)
 
 * [Default network policies](/docs/schematics?topic=schematics-configure-k8s-cluster#k8s-cluster-network-policy)
 
@@ -1540,7 +1540,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_working_with_terraform}
 
 
-[{{site.data.keyword.bpshort}} workspaces](/docs/schematics?topic=schematics-sc-workspaces#sc-workspaces)
+[Understanding {{site.data.keyword.bpshort}} workspaces and Terraform](/docs/schematics?topic=schematics-sc-workspaces#sc-workspaces)
 
 * [{{site.data.keyword.bpshort}} workspace overview](/docs/schematics?topic=schematics-sc-workspaces#sch-wks-overview)
 
@@ -1548,7 +1548,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-sc-workspaces#sc-wks-nextsteps)
 
-[Creating workspaces and importing your Terraform](/docs/schematics?topic=schematics-sch-create-wks#sch-create-wks)
+[Creating {{site.data.keyword.bpshort}} workspaces and importing your Terraform](/docs/schematics?topic=schematics-sch-create-wks#sch-create-wks)
 
 * [Before you begin](/docs/schematics?topic=schematics-sch-create-wks#prerequisites-create)
 
@@ -1576,7 +1576,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [List of Terraform environment variables](/docs/schematics?topic=schematics-set-parallelism#list-special-env-vars)
 
-[Creating Terraform templates](/docs/schematics?topic=schematics-create-tf-config#create-tf-config)
+[Creating Terraform templates for use with {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-create-tf-config#create-tf-config)
 
 * [Configuring the `provider` block](/docs/schematics?topic=schematics-create-tf-config#configure-provider)
 
@@ -1631,7 +1631,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Setting up a continuous delivery toolchain for your workspace](/docs/schematics?topic=schematics-workspaces-plan#continuous-delivery)
 
-[Running a workspace plan](/docs/schematics?topic=schematics-sch-plan-wks#sch-plan-wks)
+[Running a plan on a {{site.data.keyword.bpshort}} workspace before you deploy](/docs/schematics?topic=schematics-sch-plan-wks#sch-plan-wks)
 
 * [Before you begin](/docs/schematics?topic=schematics-sch-plan-wks#plan-prerequisites)
 
@@ -1651,7 +1651,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-sch-plan-wks&interface=terraform#sch-plan-wks-nextsteps)
 
-[Running a workspace apply](/docs/schematics?topic=schematics-sch-deploy-wks#sch-deploy-wks)
+[Running a {{site.data.keyword.bpshort}} workspace apply to deploy resources](/docs/schematics?topic=schematics-sch-deploy-wks#sch-deploy-wks)
 
 * [Before you begin](/docs/schematics?topic=schematics-sch-deploy-wks#deploy-prerequisites)
 
@@ -1671,7 +1671,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-sch-deploy-wks&interface=terraform#sch-deploy-wks-nextsteps)
 
-[Updating workspaces](/docs/schematics?topic=schematics-sch-update-wks#sch-update-wks)
+[Updating the details of your {{site.data.keyword.bpshort}} workspace](/docs/schematics?topic=schematics-sch-update-wks#sch-update-wks)
 
 * [Before you begin](/docs/schematics?topic=schematics-sch-update-wks#update-prerequisites)
 
@@ -1691,7 +1691,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-sch-update-wks&interface=terraform#sch-update-wks-nextsteps)
 
-[Displaying workspaces](/docs/schematics?topic=schematics-sch-display-wks#sch-display-wks)
+[Displaying {{site.data.keyword.bpshort}} workspaces and workspace details](/docs/schematics?topic=schematics-sch-display-wks#sch-display-wks)
 
 * [Before you begin](/docs/schematics?topic=schematics-sch-display-wks#display-prerequisites)
 
@@ -1711,7 +1711,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-sch-display-wks&interface=terraform#sch-list-wks-nextsteps)
 
-[Deleting a workspace](/docs/schematics?topic=schematics-sch-delete-wks#sch-delete-wks)
+[Deleting a {{site.data.keyword.bpshort}} workspace and its resources](/docs/schematics?topic=schematics-sch-delete-wks#sch-delete-wks)
 
 * [Before you begin](/docs/schematics?topic=schematics-sch-delete-wks#prerequisites-delete)
 
@@ -1729,13 +1729,13 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-sch-delete-wks&interface=terraform#sch-delete-wks-nextsteps)
 
-[Downloading workspace job files](/docs/schematics?topic=schematics-job-download#job-download)
+[Downloading {{site.data.keyword.bpshort}} workspace job files and state files](/docs/schematics?topic=schematics-job-download#job-download)
 
 * [Workspace job execution](/docs/schematics?topic=schematics-job-download#wks-job-execution)
 
 * [Note](/docs/schematics?topic=schematics-job-download#job-note)
 
-[Stopping or terminating running jobs](/docs/schematics?topic=schematics-interrupt-job#interrupt-job)
+[Stopping or terminating running {{site.data.keyword.bpshort}} jobs](/docs/schematics?topic=schematics-interrupt-job#interrupt-job)
 
 * [Stop job types](/docs/schematics?topic=schematics-interrupt-job#interrupt-types)
 
@@ -1751,7 +1751,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Reviewing the {{site.data.keyword.bpshort}} job details](/docs/schematics?topic=schematics-interrupt-job&interface=api#sch-job-logs)
 
-[Workspace operational states](/docs/schematics?topic=schematics-wks-state#wks-state)
+[Understanding {{site.data.keyword.bpshort}} workspace operational states](/docs/schematics?topic=schematics-wks-state#wks-state)
 
 * [Workspace state overview](/docs/schematics?topic=schematics-wks-state#states-overview)
 
@@ -1804,7 +1804,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Removing your resources through CLI](/docs/schematics?topic=schematics-manage-lifecycle&interface=cli#destroy-resources-cli)
 
-[Detecting drift in workspaces](/docs/schematics?topic=schematics-drift-note#drift-note)
+[Detecting drift in your {{site.data.keyword.bpshort}} workspaces](/docs/schematics?topic=schematics-drift-note#drift-note)
 
 * [Example drift scenario](/docs/schematics?topic=schematics-drift-note#drift-scenario)
 
@@ -1820,11 +1820,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Creating and viewing the detect drift through API](/docs/schematics?topic=schematics-drift-note&interface=api#drift-api)
 
-[Remote state and cross-workspace access](/docs/schematics?topic=schematics-remote-state#remote-state)
+[Sharing remote state and access across {{site.data.keyword.bpshort}} workspaces](/docs/schematics?topic=schematics-remote-state#remote-state)
 
 * [Accessing workspace state and outputs](/docs/schematics?topic=schematics-remote-state#data-sources)
 
-[Terraform version support and deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-tf-version)
+[Terraform version support and deprecation in {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-tf-version)
 
 * [{{site.data.keyword.bpshort}} Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase)
 
@@ -1838,7 +1838,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [User actions](/docs/schematics?topic=schematics-deprecate-tf-version#user-action)
 
-[Upgrading to a new Terraform version](/docs/schematics?topic=schematics-migrating-terraform-version#migrating-terraform-version)
+[Upgrading a {{site.data.keyword.bpshort}} workspace to a new Terraform version](/docs/schematics?topic=schematics-migrating-terraform-version#migrating-terraform-version)
 
 * [Upgrading the Terraform template version 1.x and higher](/docs/schematics?topic=schematics-migrating-terraform-version#terraform-version-upgrade1x)
 
@@ -1850,13 +1850,13 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Upgrade Terraform template from `v0.13` and higher to `v1.0`](/docs/schematics?topic=schematics-migrating-terraform-version#upgrade-13-to10)
 
-[Downloading compact Git repositories](/docs/schematics?topic=schematics-compact-download#compact-download)
+[Downloading compact Git repositories in {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-compact-download#compact-download)
 
 * [Using compact download](/docs/schematics?topic=schematics-compact-download#compact-active)
 
 * [Note](/docs/schematics?topic=schematics-compact-download#compact-note)
 
-[Destroying workspace resources](/docs/schematics?topic=schematics-sch-destroy-wks#sch-destroy-wks)
+[Destroying {{site.data.keyword.cloud_notm}} resources in a {{site.data.keyword.bpshort}} workspace](/docs/schematics?topic=schematics-sch-destroy-wks#sch-destroy-wks)
 
 * [Before you begin](/docs/schematics?topic=schematics-sch-destroy-wks#prerequisites-destroy)
 
@@ -1915,7 +1915,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Fields by log type](/docs/schematics?topic=schematics-logging#log-fields)
 
-[Monitoring metrics for {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-monitoring#monitoring)
+[Monitoring {{site.data.keyword.bpshort}} metrics with {{site.data.keyword.cloud_notm}} Monitoring](/docs/schematics?topic=schematics-monitoring#monitoring)
 
 * [Locations where metrics are generated](/docs/schematics?topic=schematics-monitoring#mon-locations)
 
@@ -1935,17 +1935,17 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
     * [`ibm_schematics_vulnerability_count`](/docs/schematics?topic=schematics-monitoring#wkspace-vulnerability-count)
 
-[Estimating infrastructure costs](/docs/schematics?topic=schematics-cost-estimation#cost-estimation)
+[Estimating {{site.data.keyword.cloud_notm}} infrastructure costs with {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-cost-estimation#cost-estimation)
 
 * [Viewing the infrastructure costs](/docs/schematics?topic=schematics-cost-estimation#cost-deploy)
 
 * [Accepting the estimated cost](/docs/schematics?topic=schematics-cost-estimation#cost-accept)
 
-[Location based access](/docs/schematics?topic=schematics-access-ibm-cloud-catalog#access-ibm-cloud-catalog)
+[Managing location based access to {{site.data.keyword.cloud_notm}} catalog](/docs/schematics?topic=schematics-access-ibm-cloud-catalog#access-ibm-cloud-catalog)
 
 * [Manage location settings in the catalog](/docs/schematics?topic=schematics-access-ibm-cloud-catalog#configure-location)
 
-[Job execution and queuing](/docs/schematics?topic=schematics-job-queue-process#job-queue-process)
+[Understanding {{site.data.keyword.bpshort}} job execution and queuing](/docs/schematics?topic=schematics-job-queue-process#job-queue-process)
 
 * [About the {{site.data.keyword.bpshort}} job queue](/docs/schematics?topic=schematics-job-queue-process#about-job-queue)
 
@@ -1955,7 +1955,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Job time out](/docs/schematics?topic=schematics-job-queue-process#job-queue-timeout)
 
-[Specifying version constraints](/docs/schematics?topic=schematics-version-constraints#version-constraints)
+[Specifying version constraints in {{site.data.keyword.bpshort}} workspaces](/docs/schematics?topic=schematics-version-constraints#version-constraints)
 
 * [Overview of {{site.data.keyword.bpshort}} images and packaged Terraform providers](/docs/schematics?topic=schematics-version-constraints#schematics-image-ov)
 
@@ -1972,7 +1972,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_enhancing_security}
 
 
-[Managing user access](/docs/schematics?topic=schematics-access#access)
+[Managing user access to {{site.data.keyword.bpshort}} by using IAM policies](/docs/schematics?topic=schematics-access#access)
 
 * [Overview of {{site.data.keyword.bpshort}} service access roles and permissions](/docs/schematics?topic=schematics-access#access-roles)
 
@@ -2000,7 +2000,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Manage the access tag in your account](/docs/schematics?topic=schematics-access#access-tag)
 
-[Protecting {{site.data.keyword.bpshort}} services with context-based restrictions](/docs/schematics?topic=schematics-access-control-cbr#access-control-cbr)
+[Protecting {{site.data.keyword.bpshort}} with context-based restrictions](/docs/schematics?topic=schematics-access-control-cbr#access-control-cbr)
 
 * [Managing CBR settings](/docs/schematics?topic=schematics-access-control-cbr#manage-cbr-settings)
 
@@ -2020,7 +2020,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Next steps](/docs/schematics?topic=schematics-access-control-cbr&interface=ui#cbr-next-steps)
 
-[Using private endpoints](/docs/schematics?topic=schematics-private-endpoints#private-endpoints)
+[Using private endpoints to access {{site.data.keyword.bplong_notm}}](/docs/schematics?topic=schematics-private-endpoints#private-endpoints)
 
 * [Private service endpoints in {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-private-endpoints#private-cse)
 
@@ -2034,7 +2034,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
     * [Adding Virtual Private Endpoint Gateways for {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-private-endpoints#endpoint-add)
 
-[Securing your data with encryption](/docs/schematics?topic=schematics-secure-data#secure-data)
+[Securing your {{site.data.keyword.bpshort}} data with encryption](/docs/schematics?topic=schematics-secure-data#secure-data)
 
 * [How your data is stored and encrypted in {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-secure-data#data-storage)
 
@@ -2054,7 +2054,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [{{site.data.keyword.bpshort}} IP addresses](/docs/schematics?topic=schematics-allowed-ipaddresses#ipaddresses)
 
-[Data privacy and governance](/docs/schematics?topic=schematics-data-privacy-and-governance#data-privacy-and-governance)
+[Understanding data privacy and governance in {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-data-privacy-and-governance#data-privacy-and-governance)
 
 [General Data Protection Regulation (GDPR)](/docs/schematics?topic=schematics-general-data-protection-regulation-gdpr#general-data-protection-regulation-gdpr)
 
@@ -2072,7 +2072,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Deletion of data](/docs/schematics?topic=schematics-general-data-protection-regulation-gdpr#deletion-of-data)
 
-[Deleting {{site.data.keyword.bpshort}} data](/docs/schematics?topic=schematics-delete-schematics-data-intro#delete-schematics-data-intro)
+[Deleting your {{site.data.keyword.bpshort}} data and objects from {{site.data.keyword.cloud_notm}}](/docs/schematics?topic=schematics-delete-schematics-data-intro#delete-schematics-data-intro)
 
 * [Scope](/docs/schematics?topic=schematics-delete-schematics-data-intro#delete-schematics-data-scope)
 
@@ -2136,11 +2136,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [How {{site.data.keyword.IBM_notm}} maintains services](/docs/schematics?topic=schematics-ha-dr#ibm-service-maintenance)
 
 
-## Your responsibilities when using {{site.data.keyword.bpshort}}
-{: #sitemap_your_responsibilities_when_using_}
+## Understanding your responsibilities when using {{site.data.keyword.bpshort}}
+{: #sitemap_understanding_your_responsibilities_when_using_}
 
 
-[Your responsibilities when using {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-sc-responsibilities#sc-responsibilities)
+[Understanding your responsibilities when using {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-sc-responsibilities#sc-responsibilities)
 
 * [Incident and operations management](/docs/schematics?topic=schematics-sc-responsibilities#incident-ops-mgt)
 
@@ -2333,7 +2333,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_understanding_security_and_compliance}
 
 
-[Understanding security with Schematics](/docs/schematics?topic=schematics-security#security)
+[Understanding security and data protection in {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-security#security)
 
 * [Secure access control](/docs/schematics?topic=schematics-security#secure-access-control)
 
@@ -2350,11 +2350,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [SOC 2 Type 2 Certification](/docs/schematics?topic=schematics-compliance#soc-2-type-2-certification)
 
 
-## Understanding data portability for {{site.data.keyword.bpshort}}
-{: #sitemap_understanding_data_portability_for_}
+## Understanding data portability in {{site.data.keyword.bplong_notm}}
+{: #sitemap_understanding_data_portability_in_}
 
 
-[Understanding data portability for {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-data-portability#data-portability)
+[Understanding data portability in {{site.data.keyword.bplong_notm}}](/docs/schematics?topic=schematics-data-portability#data-portability)
 
 * [Responsibilities](/docs/schematics?topic=schematics-data-portability#data-portability-responsibilities)
 
@@ -2369,7 +2369,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_schematics_sdks}
 
 
-[{{site.data.keyword.bpshort}} SDKs](/docs/schematics?topic=schematics-schematics-sdks#schematics-sdks)
+[Using {{site.data.keyword.bpshort}} SDKs to automate IaC in your applications](/docs/schematics?topic=schematics-schematics-sdks#schematics-sdks)
 
 [IBM Cloud Schematics Go SDK](https://github.com/IBM/schematics-go-sdk/blob/main/README.md){: external}
 
@@ -2387,22 +2387,22 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 [Ansible documentation](https://docs.ansible.com/projects/ansible/latest/index.html){: external}
 
 
-## {{site.data.keyword.bpshort}} worker runtime
-{: #sitemap__worker_runtime}
+## Understanding the {{site.data.keyword.bpshort}} worker runtime and job pods
+{: #sitemap_understanding_the_worker_runtime_and_job_pods}
 
 
-[{{site.data.keyword.bpshort}} worker runtime](/docs/schematics?topic=schematics-sch-utilities#sch-utilities)
+[Understanding the {{site.data.keyword.bpshort}} worker runtime and job pods](/docs/schematics?topic=schematics-sch-utilities#sch-utilities)
 
 * [Runtime-terraform-job image](/docs/schematics?topic=schematics-sch-utilities#sch-runtime-tf-job)
 
 * [Runtime-ansible-job image](/docs/schematics?topic=schematics-sch-utilities#sch-runtime-ansible-job)
 
 
-## Service locations and endpoints
-{: #sitemap_service_locations_and_endpoints}
+## Reviewing {{site.data.keyword.bpshort}} service locations and endpoints
+{: #sitemap_reviewing_service_locations_and_endpoints}
 
 
-[Service locations and endpoints](/docs/schematics?topic=schematics-locations#locations)
+[Reviewing {{site.data.keyword.bpshort}} service locations and endpoints](/docs/schematics?topic=schematics-locations#locations)
 
 * [Where can I create and run {{site.data.keyword.bpshort}} workspaces?](/docs/schematics?topic=schematics-locations#where-wks-created)
 
@@ -2413,11 +2413,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Where are my Cloud resources provisioned?](/docs/schematics?topic=schematics-locations#where-are-resources-provisioned)
 
 
-## Adoption considerations
-{: #sitemap_adoption_considerations}
+## Reviewing {{site.data.keyword.bpshort}} adoption considerations and limits
+{: #sitemap_reviewing_adoption_considerations_and_limits}
 
 
-[Adoption considerations](/docs/schematics?topic=schematics-schematics-limitations#schematics-limitations)
+[Reviewing {{site.data.keyword.bpshort}} adoption considerations and limits](/docs/schematics?topic=schematics-schematics-limitations#schematics-limitations)
 
 * [Differences to native Terraform](/docs/schematics?topic=schematics-schematics-limitations#terraform-vs-schematics)
 
@@ -2436,18 +2436,18 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Cost estimate](/docs/schematics?topic=schematics-schematics-limitations#cost-restrictions)
 
 
-## High availability and disaster recovery
-{: #sitemap_high_availability_and_disaster_recovery}
+## High availability and disaster recovery for {{site.data.keyword.bpshort}}
+{: #sitemap_high_availability_and_disaster_recovery_for_}
 
 
-[High availability and disaster recovery](/docs/schematics?topic=schematics-high-availability#high-availability)
+[High availability and disaster recovery for {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-high-availability#high-availability)
 
 
-## {{site.data.keyword.bpshort}} notices
-{: #sitemap__notices}
+## Understanding {{site.data.keyword.bpshort}} notices in IBM Cloud documentation
+{: #sitemap_understanding_notices_in_ibm_cloud_documentation}
 
 
-[{{site.data.keyword.bpshort}} notices](/docs/schematics?topic=schematics-schematics-notices#schematics-notices)
+[Understanding {{site.data.keyword.bpshort}} notices in IBM Cloud documentation](/docs/schematics?topic=schematics-schematics-notices#schematics-notices)
 
 * [Creative Commons Attribution 3.0](/docs/schematics?topic=schematics-schematics-notices#CC-BY-3.0)
 
@@ -2464,11 +2464,11 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 * [Creative Commons Attribution Share Alike 4.0 Generic](/docs/schematics?topic=schematics-schematics-notices#CC-BY-SA-4.0)
 
 
-## Getting help and support
-{: #sitemap_getting_help_and_support}
+## Getting help and support for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}
+{: #sitemap_getting_help_and_support_for_}
 
 
-[Getting help and support](/docs/schematics?topic=schematics-schematics-help#schematics-help)
+[Getting help and support for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-schematics-help#schematics-help)
 
 * [Providing support case details](/docs/schematics?topic=schematics-schematics-help#support-case-details)
 
@@ -2477,7 +2477,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_faqs}
 
 
-[Ansible](/docs/schematics?topic=schematics-actions-faq#actions-faq)
+[Ansible and actions FAQs for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-actions-faq#actions-faq)
 
 * [Are Classic VSIs supported for use with actions?](/docs/schematics?topic=schematics-actions-faq#Classic-vsi-faq)
 
@@ -2493,7 +2493,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Can I run Ansible playbooks with {{site.data.keyword.bpshort}}?](/docs/schematics?topic=schematics-actions-faq#ansible-playbooks)
 
-[Extensions](/docs/schematics?topic=schematics-faqs-agent#faqs-agent)
+[Extensions and agents FAQs for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-faqs-agent#faqs-agent)
 
 * [What are the updates in the GA agent release?](/docs/schematics?topic=schematics-faqs-agent#faqs-agent-update)
 
@@ -2553,7 +2553,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [Can {{site.data.keyword.bpshort}} Agent update a connection with the private Git instance?](/docs/schematics?topic=schematics-faqs-agent#faqs-git-instance-update)
 
-[General FAQs](/docs/schematics?topic=schematics-general-faq#general-faq)
+[General FAQs about {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}} and how it works](/docs/schematics?topic=schematics-general-faq#general-faq)
 
 * [What is {{site.data.keyword.bplong_notm}} and how does it work?](/docs/schematics?topic=schematics-general-faq#what-is-schematics)
 
@@ -2655,7 +2655,7 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 
 * [What are the endpoints supported by {{site.data.keyword.bpshort}}?](/docs/schematics?topic=schematics-general-faq#sch-endpoint-faq)
 
-[Terraform](/docs/schematics?topic=schematics-workspaces-faq#workspaces-faq)
+[Terraform and workspaces FAQs for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}](/docs/schematics?topic=schematics-workspaces-faq#workspaces-faq)
 
 * [Does {{site.data.keyword.bpfull_notm}} support multiple Terraform provider versions?](/docs/schematics?topic=schematics-workspaces-faq#provider-versions)
 
@@ -2769,32 +2769,32 @@ Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to qu
 {: #sitemap_terraform_errors}
 
 
-[Why do {{site.data.keyword.bpshort}} workspaces create using the API/UI/CLI fails?](/docs/schematics?topic=schematics-wks-create-api#wks-create-api)
+[Why does creating a {{site.data.keyword.bpshort}} workspace fail with the API?](/docs/schematics?topic=schematics-wks-create-api#wks-create-api)
 
-[I tried to create a workspace, why did it fail?](/docs/schematics?topic=schematics-wks-failure#wks-failure)
+[Why did my {{site.data.keyword.bpshort}} workspace creation fail?](/docs/schematics?topic=schematics-wks-failure#wks-failure)
 
 * [Workspace create fails with message `Request Entity Too Large`](/docs/schematics?topic=schematics-wks-failure#wks-new-fails1)
 
-[Why does the Terraform script that contains the Kubernetes cluster namespaces fails as connection refused?](/docs/schematics?topic=schematics-wks-connection-refuse#wks-connection-refuse)
+[Why does Generate Plan fail with connection refused?](/docs/schematics?topic=schematics-wks-connection-refuse#wks-connection-refuse)
 
-[Why is {{site.data.keyword.bpshort}} apply failing?](/docs/schematics?topic=schematics-nullresource-errors#nullresource-errors)
+[Why is {{site.data.keyword.bpshort}} apply failing with null_resource?](/docs/schematics?topic=schematics-nullresource-errors#nullresource-errors)
 
-[Why do timeout failures cause tainted Cloud resources?](/docs/schematics?topic=schematics-tainted-resources#tainted-resources)
+[Why do timeout failures taint {{site.data.keyword.bpshort}} resources?](/docs/schematics?topic=schematics-tainted-resources#tainted-resources)
 
 [Why can't {{site.data.keyword.bpshort}} find my resource group?](/docs/schematics?topic=schematics-rg-not-found#rg-not-found)
 
-[Why am I receiving 5xx HTTP errors?](/docs/schematics?topic=schematics-server-errors#server-errors)
+[Why am I receiving 5xx HTTP errors in {{site.data.keyword.bpshort}}?](/docs/schematics?topic=schematics-server-errors#server-errors)
 
 
 ### Troubleshooting Extensions
 {: #sitemap_troubleshooting_extensions}
 
 
-[How can I provide value for the `schematics_resource_crn` variable?](/docs/schematics?topic=schematics-agent-crn-not-found#agent-crn-not-found)
+[How do I fix the missing `schematics_resource_crn` variable?](/docs/schematics?topic=schematics-agent-crn-not-found#agent-crn-not-found)
 
-[Why am I getting a create endpoint gateway error with the wrong number of segments in CRN?](/docs/schematics?topic=schematics-agent-endpoint-error#agent-endpoint-error)
+[Why do I get an endpoint gateway error in {{site.data.keyword.bpshort}}?](/docs/schematics?topic=schematics-agent-endpoint-error#agent-endpoint-error)
 
-[Troubleshooting Ansible](/docs/schematics?topic=schematics-handling-error#handling-error)
+[Troubleshooting Ansible errors in {{site.data.keyword.bpshort}} actions](/docs/schematics?topic=schematics-handling-error#handling-error)
 
 * [Action error messages](/docs/schematics?topic=schematics-handling-error#action-errmsg)
 

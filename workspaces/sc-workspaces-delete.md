@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics, delete workspace
+keywords: schematics workspaces, workspaces, schematics, delete workspace, ibm cloud schematics, destroy resources
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting a workspace
+# Deleting a {{site.data.keyword.bpshort}} workspace and its resources
 {: #sch-delete-wks}
 
-Deletes a workspace from the {{site.data.keyword.bplong_notm}}. Deleting a workspace does not automatically remove the Cloud resources that the workspace manages. Use workspace destroy to remove all resources that are associated with the workspace.
+Delete a workspace from {{site.data.keyword.bplong_notm}}. Deleting a workspace does not remove its {{site.data.keyword.cloud_notm}} resources, so run a workspace destroy first to remove them.
 {: shortdesc}
 
 {{site.data.keyword.bplong_notm}} is deprecating older versions of Terraform and introducing support for newer Terraform version. For more information, see the [Schematics Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase) and the [Deprecation Schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).
