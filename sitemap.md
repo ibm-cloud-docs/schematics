@@ -2,17 +2,20 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-09-04"
+lastupdated: "2026-11-10"
 
-keywords: schematics
+keywords: schematics, ibm cloud schematics, site map, schematics documentation
 subcollection: schematics
 
 ---
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Site map
+# Browsing the {{site.data.keyword.bplong_notm}} documentation site map
 {: #sitemap}
+
+Browse the site map of the {{site.data.keyword.bplong_notm}} documentation to quickly find topics about workspaces, actions, agents, blueprints, and troubleshooting.
+{: shortdesc}
 
 
 
