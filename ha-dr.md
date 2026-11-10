@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2019, 2025
-lastupdated: "2025-10-13"
+  years: 2019, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics activity tracker events, schematics events, schematics audit, schematics audit events, schematics audit logs
+keywords: schematics activity tracker events, schematics events, schematics audit, schematics audit events, schematics audit logs, ibm cloud schematics, high availability, disaster recovery, service level objectives
 
 subcollection: schematics
 
@@ -12,13 +12,15 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# High availability and disaster recovery
+# High availability and disaster recovery for {{site.data.keyword.bpshort}}
 {: #high-availability}
+
+Learn how {{site.data.keyword.bplong_notm}} meets its service level objectives with the Standard plan, and how regions and data centers support high availability.
+{: shortdesc}
 {: help}
 {: support}
 
 {{site.data.keyword.bpshort}} is a service that fulfills the defined [Service Level Objectives (SLO)](/docs/resiliency?topic=resiliency-slo) with the Standard plan. For more information about the available {{site.data.keyword.cloud}} regions and data centers for {{site.data.keyword.bpshort}}, see [Service and infrastructure availability by location](/docs/overview?topic=overview-services_region).
-{: shortdesc}
 
 High availability is a core discipline in an IT infrastructure to keep your resources healthy and your app workloads up and running, even after a partial or full site failure. The main purpose of high availability is to eliminate potential points of failure in an IT infrastructure. For example, you can prepare for the failure of one system by adding redundancy and setting up failover mechanisms.
 

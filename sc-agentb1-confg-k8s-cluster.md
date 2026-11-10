@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: configuring kubernetes cluster for agent, configure kubernetes cluster, kubernetes cluster
+keywords: configuring kubernetes cluster for agent, configure kubernetes cluster, kubernetes cluster, ibm cloud schematics, agent configuration, kubernetes cluster configuration
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Agent and Kubernetes configuration 
+# Configuring the {{site.data.keyword.bpshort}} agent on a Kubernetes cluster
 {: #configure-k8s-cluster}
 
-{{site.data.keyword.bplong}} Agent extends the ability to work directly with your cloud infrastructure on your private network or in any isolated network zones. Customization of a deployed agent is performed through configuration options set on the Kubernetes cluster. If the agent is redeployed all customization of the cluster parameters is lost.
+Customize a deployed {{site.data.keyword.bplong_notm}} agent with configuration options on your Kubernetes cluster, and learn what happens to the settings when you redeploy.
 {: shortdesc}
+
+{{site.data.keyword.bplong}} Agent extends the ability to work directly with your cloud infrastructure on your private network or in any isolated network zones. Customization of a deployed agent is performed through configuration options set on the Kubernetes cluster. If the agent is redeployed all customization of the cluster parameters is lost.
 
 When an agent is deployed, by default the following configuration options are applied on the cluster. The applied configuration is reproduced here for reference.
 

@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: endpoint gateway failed, schematics endpoint gateway error, wrong number of segments in crn
+keywords: endpoint gateway failed, schematics endpoint gateway error, wrong number of segments in crn, ibm cloud schematics, endpoint gateway
 
 subcollection: schematics
 content-type: troubleshoot
@@ -13,8 +13,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why am I getting a create endpoint gateway error with the wrong number of segments in CRN?
+# Why do I get an endpoint gateway error in {{site.data.keyword.bpshort}}?
 {: #agent-endpoint-error}
+
+Troubleshoot the Create Endpoint Gateway failed error with the wrong number of segments in CRN, which occurs during a {{site.data.keyword.bplong_notm}} plan or apply.
+{: shortdesc}
 
 When you run an {{site.data.keyword.bplong_notm}} plan or apply action, {{site.data.keyword.bpshort}} workspaces produces the endpoint gateway that is failed with wrong number of segments in CRN. Following error message is received.
 {: tsSymptoms}

@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-11-18"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics ansible, schematics action, create schematics actions, run ansible playbooks
+keywords: schematics ansible, schematics action, create schematics actions, run ansible playbooks, ibm cloud schematics, create ansible playbook, schematics actions
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating an Ansible playbook
+# Creating an Ansible playbook for {{site.data.keyword.bpshort}} actions
 {: #create-playbook}
 
-To create your Ansible playbook for use with {{site.data.keyword.bpshort}}, follow these [prerequisites](/docs/schematics?topic=schematics-create-playbook#plan-ansible-playbook) and the general steps.
+Learn how to create an Ansible playbook that you can use with {{site.data.keyword.bplong_notm}} actions, starting with the prerequisites and the general steps to follow.
 {: shortdesc}
+
+To create your Ansible playbook for use with {{site.data.keyword.bpshort}}, follow these [prerequisites](/docs/schematics?topic=schematics-create-playbook#plan-ansible-playbook) and the general steps.
 
 Want to use existing Ansible playbooks to get started? Try out one of the [IBM-provided Ansible playbooks](/docs/schematics?topic=schematics-sample_actiontemplates) or browse existing Ansible collections and roles in [Ansible Galaxy](https://galaxy.ansible.com/){: external}
 {: tip}

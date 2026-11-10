@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics limitations, schematics variables.tf, schematics local variables file, schematics local variable, schematics output.tf, schematics terraform.tfstate, adoption, considerations
+keywords: schematics limitations, schematics variables.tf, schematics local variables file, schematics local variable, schematics output.tf, schematics terraform.tfstate, adoption, considerations, ibm cloud schematics, adoption considerations, limitations
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adoption considerations
+# Reviewing {{site.data.keyword.bpshort}} adoption considerations and limits
 {: #schematics-limitations}
 
-Review the following considerations when adopting {{site.data.keyword.bplong_notm}}. Additionally review the section on [workspace setup](/docs/schematics?topic=schematics-create-tf-config&interface=ui#configure-provider) for the details of how to work with your Terraform configurations stored in Git repositories.
+Review the considerations before you adopt {{site.data.keyword.bplong_notm}}, and learn how to work with Terraform configurations that are stored in Git repositories.
 {: shortdesc}
+
+Review the following considerations when adopting {{site.data.keyword.bplong_notm}}. Additionally review the section on [workspace setup](/docs/schematics?topic=schematics-create-tf-config&interface=ui#configure-provider) for the details of how to work with your Terraform configurations stored in Git repositories.
 
 ## Differences to native Terraform
 {: #terraform-vs-schematics}

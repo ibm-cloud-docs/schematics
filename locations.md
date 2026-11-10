@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-07-30"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics locations, schematics regions, schematics zones, schematics endpoints, schematics service endpoints
+keywords: schematics locations, schematics regions, schematics zones, schematics endpoints, schematics service endpoints, ibm cloud schematics, service locations, api endpoints, regions
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Service locations and endpoints
+# Reviewing {{site.data.keyword.bpshort}} service locations and endpoints
 {: #locations}
+
+Review the {{site.data.keyword.bplong_notm}} locations and API endpoints, and how {{site.data.keyword.bpshort}} separates data and template storage from the region where resources deploy.
+{: shortdesc}
 
 Review the {{site.data.keyword.bplong_notm}} supported locations and how {{site.data.keyword.bpshort}} differentiates between the user data and template storage location, and the deployment region of your {{site.data.keyword.cloud}} resources.
 

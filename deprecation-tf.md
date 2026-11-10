@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-09-24"
+lastupdated: "2026-11-10"
 
-keywords: terraform version deprecation, deprecation, terraform support schematics
+keywords: terraform version deprecation, deprecation, terraform support schematics, ibm cloud schematics, terraform version support, terraform deprecation lifecycle
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Terraform version support and deprecation lifecycle
+# Terraform version support and deprecation in {{site.data.keyword.bpshort}}
 {: #deprecate-tf-version}
+
+Review how {{site.data.keyword.bplong_notm}} supports Terraform versions, when versions are deprecated, and how to upgrade your workspaces to a supported Terraform release.
+{: shortdesc}
 
 {{site.data.keyword.bpshort}} service supports `Terraform_v1.4.6`, `Terraform_v1.5.7`, `Terraform_v1.6.6`, `Terraform_v1.7.5`, `Terraform_v1.8.5`, `Terraform_v1.9.2`, `Terraform_v1.10.5`, `Terraform_v1.11`, `Terraform_v1.12`, `Terraform_v1.13` and `Terraform_v.1.14`. `Terraform_v1.12` is set as default version.
 
@@ -22,7 +25,6 @@ subcollection: schematics
 It is advisable to always upgrade to the current Terraform release supported by {{site.data.keyword.bpshort}}. For compliance and security considerations, remain on a Terraform release with HashiCorp Configuration Language (HCL) provided maintenance and security fixes. For more information about Terraform fix support, {{site.data.keyword.bpshort}} end of marketing dates for Terraform releases, and end of support, see the [deprecation schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).
 
 For more information about updating the Terraform release, see [Upgrading the Terraform workspace version](/docs/schematics?topic=schematics-migrating-terraform-version#migrate-steps12). Terraform v1.0 was a major release for Terraform, marking the transition to a stable `1.x` release. HCL made [compatibility promises for the 1.x releases](https://developer.hashicorp.com/terraform/language/v1-compatibility-promises), for the core Terraform features and function. No changes that are needed to HCL templates to upgrade through the 1.x releases.
-{: shortdesc}
 
 ## {{site.data.keyword.bpshort}} Terraform deprecation lifecycle
 {: #deprecate-phase}

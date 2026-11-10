@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics, schematics action, create schematics actions, run ansible playbooks, delete schematics action, 
+keywords: schematics, schematics action, create schematics actions, run ansible playbooks, delete schematics action, ibm cloud schematics, null_resource, apply fails, terraform script error
 
 subcollection: schematics
 content-type: troubleshoot
@@ -13,8 +13,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why is {{site.data.keyword.bpshort}} apply failing?
+# Why is {{site.data.keyword.bpshort}} apply failing with null_resource?
 {: #nullresource-errors}
+
+Troubleshoot a failed {{site.data.keyword.bplong_notm}} apply action when a Terraform null_resource runs a script on a target resource and the script returns an error.
+{: shortdesc}
 
 You want to apply a Terraform template in {{site.data.keyword.cloud_notm}} that runs scripts on a target resource. To run the script, you use the Terraform `null_resource` in your configuration file. However, when you run the {{site.data.keyword.bpshort}} apply action, the action fails and you receive an error message that can include internal, timeout, connection, or input errors.
 {: tsSymptoms}

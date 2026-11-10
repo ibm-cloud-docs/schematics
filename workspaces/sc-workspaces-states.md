@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-03-13"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, schematics workspace vs github repo, schematics workspace access, schematics freeze workspace
+keywords: schematics workspaces, schematics workspace vs github repo, schematics workspace access, schematics freeze workspace, ibm cloud schematics, workspace states, workspace status
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Workspace operational states
+# Understanding {{site.data.keyword.bpshort}} workspace operational states
 {: #wks-state}
+
+Review the operational states of a {{site.data.keyword.bplong_notm}} workspace and learn which states appear in the console, the command line, or only through the API.
+{: shortdesc}
 
 ## Workspace state overview
 {: #states-overview}

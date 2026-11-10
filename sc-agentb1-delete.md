@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics agent deleting, deleting agent, agent deleting, command-line, api, ui
+keywords: schematics agent deleting, deleting agent, agent deleting, command-line, api, ui, ibm cloud schematics, delete agent, uninstall agent
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting an agent
+# Deleting a {{site.data.keyword.bpshort}} agent from your Kubernetes cluster
 {: #delete-agent-overview}
+
+Delete a {{site.data.keyword.bplong_notm}} agent and uninstall it from your Kubernetes cluster by using the agent delete command with the AGENT_ID of the agent.
+{: shortdesc}
 
 When an agent is no longer needed, you can delete the agent.
 

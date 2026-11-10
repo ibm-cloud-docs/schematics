@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-23"
+lastupdated: "2026-11-10"
 
-keywords: schematics, automation, terraform
+keywords: schematics, automation, terraform, ibm cloud schematics, iam access policies, schematics permissions, user access
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing user access
+# Managing user access to {{site.data.keyword.bpshort}} by using IAM policies
 {: #access}
 
-Use [{{site.data.keyword.iamlong}}](/docs/iam?topic=iam-iamoverview) to grant permissions to {{site.data.keyword.bpshort}} workspaces and actions.
+Use {{site.data.keyword.cloud_notm}} Identity and Access Management (IAM) to grant users the permissions that they need to work with {{site.data.keyword.bplong_notm}} workspaces and actions.
 {: shortdesc}
+
+Use [{{site.data.keyword.iamlong}}](/docs/iam?topic=iam-iamoverview) to grant permissions to {{site.data.keyword.bpshort}} workspaces and actions.
 
 As the {{site.data.keyword.cloud}} account owner, you need to make sure that you control user access to {{site.data.keyword.bpshort}} workspaces and the actions in your account. {{site.data.keyword.bplong_notm}} integrate with {{site.data.keyword.iamlong}} (IAM) to securely authenticate users for platform services and control access to the resources. IAM uses the concept of resource groups, access groups, roles, and access policies to manage the access to {{site.data.keyword.cloud}} resources. For more information about how IAM works? And how you can use resource groups, access groups, and access policies to organize {{site.data.keyword.bpshort}} access for a team? See [What is {{site.data.keyword.iamlong}}?](/docs/iam?topic=iam-iamoverview)
 

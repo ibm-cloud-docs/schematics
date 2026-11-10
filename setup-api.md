@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: schematics api, schematics command-line, schematics commands, terraform commands, cli, setting up, api
+keywords: schematics api, schematics command-line, schematics commands, terraform commands, cli, setting up, api, ibm cloud schematics, automate cloud resources
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up the API
+# Setting up the {{site.data.keyword.bpshort}} API to automate {{site.data.keyword.cloud_notm}}
 {: #setup-api}
 
-You can use the {{site.data.keyword.bplong}} API to automate {{site.data.keyword.bpshort}} capabilities in {{site.data.keyword.cloud_notm}}. To use the CLI, see [Preparing to use the CLI](/docs/schematics?topic=schematics-setup-cli).
+Use the {{site.data.keyword.bplong_notm}} API to automate infrastructure provisioning, configuration, and app deployment in {{site.data.keyword.cloud_notm}}, or use the CLI instead.
 {: shortdesc}
+
+To use the CLI, see [Preparing to use the CLI](/docs/schematics?topic=schematics-setup-cli).
 
 To find an overview of supported {{site.data.keyword.bplong}} `APIs`, API endpoints, and required API header and body information, see the [{{site.data.keyword.bpshort}} API documentation](/apis/schematics){: external}.
 {: tip}

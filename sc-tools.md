@@ -2,9 +2,9 @@
 
 copyright: 
   years: 2017, 2021
-lastupdated: "2026-08-14"
+lastupdated: "2026-11-10"
 
-keywords: tools and utilities, utilities, tools, runtime tools, schematics tools, schematics utilities
+keywords: tools and utilities, utilities, tools, runtime tools, schematics tools, schematics utilities, ibm cloud schematics, worker runtime, job pod, terraform worker, ansible worker
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.bpshort}} worker runtime
+# Understanding the {{site.data.keyword.bpshort}} worker runtime and job pods
 {: #sch-utilities}
+
+Learn how the {{site.data.keyword.bplong_notm}} worker runtime runs your Terraform and Ansible jobs as Kubernetes job pods that run one command and then self-destruct.
+{: shortdesc}
 
 The {{site.data.keyword.bpshort}} worker runs your automation workload. The workload is deployed as a Kubernetes job pod that run only one {{site.data.keyword.bpshort}} automation command and self-destructs on completion. All your {{site.data.keyword.bpshort}} command such as `schematics plan`, `schematics apply`, `schematics run`, and `schematics destroy` runs by using the {{site.data.keyword.bpshort}} worker pods. In addition to the core Terraform CLI and Ansible CLI, the {{site.data.keyword.bpshort}} worker job images include several utilities and executables.
 

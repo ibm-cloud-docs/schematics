@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics
+keywords: schematics workspaces, workspaces, schematics, ibm cloud schematics, create workspace, import terraform, git repository
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating workspaces and importing your Terraform
+# Creating {{site.data.keyword.bpshort}} workspaces and importing your Terraform
 {: #sch-create-wks}
 
-Use a {{site.data.keyword.bpshort}} to manage your {{site.data.keyword.bplong_notm}} resources using Terraform. Workspace settings define the Terraform engine hosted in a Git repository to be used, along with any input variables to customize the template.
+Create a {{site.data.keyword.bplong_notm}} workspace to manage your {{site.data.keyword.cloud_notm}} resources with Terraform, and import a template from Git with the variables that it needs.
 {: shortdesc}
 
 {{site.data.keyword.bplong_notm}} is deprecating older versions of Terraform and introducing support for newer Terraform version. For more information, see the [Schematics Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase) and the [Deprecation Schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics, deploy workspace
+keywords: schematics workspaces, workspaces, schematics, deploy workspace, ibm cloud schematics, workspace apply, deploy resources, terraform apply
 
 subcollection: schematics
 
@@ -12,13 +12,15 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Running a workspace apply
+# Running a {{site.data.keyword.bpshort}} workspace apply to deploy resources
 {: #sch-deploy-wks}
+
+Run an apply in {{site.data.keyword.bplong_notm}} to deploy and manage resources in any {{site.data.keyword.cloud_notm}} location. The workspace region is independent of the resource region.
+{: shortdesc}
 
 {{site.data.keyword.bpshort}} uses workspaces to deploy and manage resources in {{site.data.keyword.cloud}} accounts.
 
 {{site.data.keyword.bplong_notm}} enables you to deploy and manage resources in any {{site.data.keyword.cloud_notm}} location or region globally. The region where you create and work with your {{site.data.keyword.bpshort}} workspaces and actions is independent of the region where your Cloud resources are deployed or configured.
-{: shortdesc}
 
 {{site.data.keyword.bplong_notm}} runs your jobs from the {{site.data.keyword.bpshort}} region hosting the workspace and remotely accesses services to provision resources in the target regions determined by your Terraform templates. Workspace operations in remote regions are unaffected by network latency between the management and target regions.
 

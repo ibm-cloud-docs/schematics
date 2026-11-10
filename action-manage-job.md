@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-10-30"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics, schematics action state,  schematics actions state, ansible state,  schematics action,
+keywords: schematics, schematics action state, schematics actions state, ansible state, schematics action, ibm cloud schematics, action job, ansible logs, job history
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Reviewing actions job
+# Reviewing {{site.data.keyword.bpshort}} action job details and Ansible logs
 {: #action-jobs}
 
-Use the {{site.data.keyword.bpshort}} actions job details to find the history of all {{site.data.keyword.bpshort}} internal activities. The activities include downloading your Ansible playbook or verifying your playbook, and to see the Ansible logs for the playbook that you ran on your target hosts.
+Review {{site.data.keyword.bplong_notm}} action job details to see the history of internal activities, playbook download and validation, and Ansible logs for target hosts.
 {: shortdesc}
+
+Use the {{site.data.keyword.bpshort}} actions job details to find the history of all {{site.data.keyword.bpshort}} internal activities. The activities include downloading your Ansible playbook or verifying your playbook, and to see the Ansible logs for the playbook that you ran on your target hosts.
 
 Jobs are classified into the following categories:
 

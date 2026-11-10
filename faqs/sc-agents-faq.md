@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-14"
+lastupdated: "2026-11-10"
 
-keywords: schematics faqs, schematics agents faq, agents faq, agents, artifactory, provider
+keywords: schematics faqs, schematics agents faq, agents faq, agents, artifactory, provider, ibm cloud schematics, agent faq, extensions faq
 
 subcollection: schematics
 
@@ -14,10 +14,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Extensions
+# Extensions and agents FAQs for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}
 {: #faqs-agent}
 
-Answers to common questions about the Agent for {{site.data.keyword.bplong_notm}}.
+Find answers to common questions about extensions and the agent for {{site.data.keyword.bplong_notm}}, grouped into sections to help you quickly find what you need.
 {: shortdesc}
 
 ## What are the updates in the GA agent release?

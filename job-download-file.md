@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: download job files, job files, schematics job
+keywords: download job files, job files, schematics job, ibm cloud schematics, state file, job logs
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Downloading workspace job files
+# Downloading {{site.data.keyword.bpshort}} workspace job files and state files
 {: #job-download}
 
+Download the logs, state files, and output files from your {{site.data.keyword.bplong_notm}} workspace jobs by using the job ID with the console, the API, or the CLI.
+{: shortdesc}
+
 {{site.data.keyword.bpshort}} Job maintains a record of an automation run. You can use the `job-id` to view your job status, download job logs, and download the output files.
-{: shordesc}
 
 ## Workspace job execution
 {: #wks-job-execution}

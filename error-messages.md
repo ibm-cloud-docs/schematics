@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-23"
+lastupdated: "2026-11-10"
 
-keywords: error message, message id, ansible error code, schematics error code
+keywords: error message, message id, ansible error code, schematics error code, ibm cloud schematics, ansible errors, return code, troubleshooting actions
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Troubleshooting Ansible
+# Troubleshooting Ansible errors in {{site.data.keyword.bpshort}} actions
 {: #handling-error}
 
-When {{site.data.keyword.bpshort}} actions or workspace receives a non-zero return code from a command, API, UI or failed during setting up the infrastructure, by default the setup halts executing. {{site.data.keyword.bpshort}} provides resolution to handle such errors and help you get the expected behavior, output.
+Troubleshoot Ansible errors in {{site.data.keyword.bplong_notm}} actions and workspaces, and learn how {{site.data.keyword.bpshort}} handles non-zero return codes to get the output you expect.
 {: shortdesc}
+
+When {{site.data.keyword.bpshort}} actions or workspace receives a non-zero return code from a command, API, UI or failed during setting up the infrastructure, by default the setup halts executing. {{site.data.keyword.bpshort}} provides resolution to handle such errors and help you get the expected behavior, output.
 
 This is not the complete list of error messages. Some messages are created by other systems, such as IAM authentication errors messages to the {{site.data.keyword.bpshort}} action.
 {: note}

@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-11-04"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics
+keywords: schematics workspaces, workspaces, schematics, ibm cloud schematics, update workspace, workspace variables
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating workspaces
+# Updating the details of your {{site.data.keyword.bpshort}} workspace
 {: #sch-update-wks}
 
-Update the details for an existing workspace, such as the workspace name, variables, or source control URL. To provision or modify IBM Cloud, see the ibmcloud schematics plan command.
+Update the details of an existing {{site.data.keyword.bplong_notm}} workspace, such as the name, variables, or source control URL, and then run a plan to preview changes.
 {: shortdesc}
+
+To provision or modify IBM Cloud, see the ibmcloud schematics plan command.
 
 {{site.data.keyword.bplong_notm}} is deprecating older versions of Terraform and introducing support for newer Terraform version. For more information, see the [Schematics Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase) and the [Deprecation Schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).
 {: deprecated}

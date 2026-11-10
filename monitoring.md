@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2018, 2025
-lastupdated: "2025-08-07"
+  years: 2018, 2026
+lastupdated: "2026-11-10"
 
-keywords: IBM Cloud, observability, schematics monitoring events, schematics events, schematics audit, schematics audit events, schematics audit logs, atracker
+keywords: IBM Cloud, observability, schematics monitoring events, schematics events, schematics audit, schematics audit events, schematics audit logs, atracker, ibm cloud schematics, platform metrics, schematics monitoring
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Monitoring metrics for {{site.data.keyword.bpshort}}
+# Monitoring {{site.data.keyword.bpshort}} metrics with {{site.data.keyword.cloud_notm}} Monitoring
 {: #monitoring}
 
-{{site.data.keyword.cloud_notm}} services, such as {{site.data.keyword.bpshort}}, generate platform metrics that you can use to gain operational visibility into the performance and health of the service in your account.
+Use platform metrics that {{site.data.keyword.bplong_notm}} generates to gain operational visibility into the performance and health of the service in your account.
 {: shortdesc}
 
 {{site.data.keyword.mon_full_notm}} is a third-party cloud-native, and container-intelligence management system that can be included as part of your {{site.data.keyword.cloud_notm}} architecture. It offers administrators, DevOps teams, and developers full-stack telemetry with advanced features to monitor and troubleshoot, define alerts, and design custom dashboards. For more information, see [Monitoring in IBM Cloud](/docs/monitoring?topic=monitoring-about-monitor).

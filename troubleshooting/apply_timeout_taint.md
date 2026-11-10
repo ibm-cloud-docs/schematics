@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-03-13"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics, schematics timeout, terraform timeout, tainted resources, untaint, taint
+keywords: schematics, schematics timeout, terraform timeout, tainted resources, untaint, taint, ibm cloud schematics, apply timeout, untaint resource
 
 subcollection: schematics
 content-type: troubleshoot
@@ -13,8 +13,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why do timeout failures cause tainted Cloud resources?
+# Why do timeout failures taint {{site.data.keyword.bpshort}} resources?
 {: #tainted-resources}
+
+Troubleshoot {{site.data.keyword.bplong_notm}} apply timeout failures that leave long-running {{site.data.keyword.cloud_notm}} resources in a tainted state, and learn how to untaint them.
+{: shortdesc}
 
 You attempted to create an Cloud resource that takes a long time to fully provision, such as {{site.data.keyword.messagehub}} or {{site.data.keyword.databases-for}}. When you run the {{site.data.keyword.bpshort}} apply action, the action fails due to timeouts results in a tainted resource.
 {: tsSymptoms}

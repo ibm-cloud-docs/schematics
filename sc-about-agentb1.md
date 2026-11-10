@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics agents, agents, terraform template to set up agents
+keywords: schematics agents, agents, terraform template to set up agents, ibm cloud schematics, private infrastructure, on-premises
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.bpshort}} agents
+# Understanding {{site.data.keyword.bpshort}} agents for private infrastructure
 {: #agent-about-intro}
 
-{{site.data.keyword.bplong}} Agent extends the ability to use {{site.data.keyword.bpshort}} workspace and action jobs to provision, configure, and securely access your private cloud and on-premises infrastructure. Dedicated agents on your private network, enable {{site.data.keyword.bpshort}} to provision, configure, and securely access private or on-premises resources. Also dedicated agents include [converged-infrastructure](https://en.wikipedia.org/wiki/Converged_infrastructure){: external}, hypervisors, private Git repositories, configuration, and {{site.data.keyword.secrets-manager_short}} services.
+Learn how {{site.data.keyword.bplong_notm}} agents provision, configure, and securely access private cloud and on-premises infrastructure from your own network.
 {: shortdesc}
+
+{{site.data.keyword.bplong}} Agent extends the ability to use {{site.data.keyword.bpshort}} workspace and action jobs to provision, configure, and securely access your private cloud and on-premises infrastructure. Dedicated agents on your private network, enable {{site.data.keyword.bpshort}} to provision, configure, and securely access private or on-premises resources. Also dedicated agents include [converged-infrastructure](https://en.wikipedia.org/wiki/Converged_infrastructure){: external}, hypervisors, private Git repositories, configuration, and {{site.data.keyword.secrets-manager_short}} services.
 
 {{site.data.keyword.bpshort}} does not have direct access to your network, to an agent or your private cloud resources. An agent uses a pull model and polls for the workspace or actions jobs that run on an agent. You are in control of the agent resources, its network policies, its connection to {{site.data.keyword.bpshort}} and the jobs that are ran on the agent. Agents are designed not to require inbound access from {{site.data.keyword.bpshort}} or the opening of inbound firewall or network access ports. All communication between the agent and {{site.data.keyword.bpshort}} is outbound from the agent and under your control.
 {: note}

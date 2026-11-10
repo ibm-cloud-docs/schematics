@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-01-19"
+lastupdated: "2026-11-10"
 
-keywords: schematics, schematics workspace create, schematics workspace create
+keywords: schematics, schematics workspace create, schematics workspace create, ibm cloud schematics, create workspace fails, bad request, api payload
 
 subcollection: schematics
 content-type: troubleshoot
@@ -13,8 +13,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why do {{site.data.keyword.bpshort}} workspaces create using the API/UI/CLI fails?
+# Why does creating a {{site.data.keyword.bpshort}} workspace fail with the API?
 {: #wks-create-api}
+
+Troubleshoot a Bad request error when you create a {{site.data.keyword.bplong_notm}} workspace with the API, UI, or CLI because the request payload is incomplete.
+{: shortdesc}
 
 The {{site.data.keyword.bpshort}} create workspace fails when you attempt to create using the API by using following CURL command.
 {: tsSymptoms}

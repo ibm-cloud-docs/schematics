@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-03-13"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics architecture, schematics compliance, schematics workload isolation, schematics dependencies
+keywords: schematics architecture, schematics compliance, schematics workload isolation, schematics dependencies, ibm cloud schematics, service architecture, workload isolation, service dependencies
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.bpshort}} architecture
+# Understanding {{site.data.keyword.bpshort}} architecture and workload isolation
 {: #compute-isolation}
 
-Learn about the {{site.data.keyword.bplong}} service architecture, service dependencies, and how client workloads are isolated from each other in {{site.data.keyword.bplong_notm}}?
+Learn about the {{site.data.keyword.bplong_notm}} service architecture, its service dependencies, and how the service isolates client workloads from each other.
 {: shortdesc}
 
 ## Architectural flow

@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-08-04"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: about schematics open source projects, open source projects, why use schematics, terraform template, schematics workspace
+keywords: about schematics open source projects, open source projects, why use schematics, terraform template, schematics workspace, ibm cloud schematics, iac tools, terraform vs ansible, helm
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Choosing your IaC tool  
+# Choosing an Infrastructure as Code tool in {{site.data.keyword.bpshort}}
 {: #schematics-open-projects}
 
-The choice of IaC tool matters. Some tools are a better fit for the task in hand. Often the use of different tools for configuration management and provisioning is the most effective choice. The section [Understanding {{site.data.keyword.bpshort}} features and IaC tools](/docs/schematics?topic=schematics-schematics-open-projects#sc-iac-mapping) identifies the mapping of Ansible and Terraform, along with operators and Helm to related {{site.data.keyword.bpshort}} features. 
+Choose the right Infrastructure as Code (IaC) tool in {{site.data.keyword.bplong_notm}}, and see how Terraform, Ansible, and Helm map to related {{site.data.keyword.bpshort}} features.
 {: shortdesc}
+
+The choice of IaC tool matters. Some tools are a better fit for the task in hand. Often the use of different tools for configuration management and provisioning is the most effective choice. The section [Understanding {{site.data.keyword.bpshort}} features and IaC tools](/docs/schematics?topic=schematics-schematics-open-projects#sc-iac-mapping) identifies the mapping of Ansible and Terraform, along with operators and Helm to related {{site.data.keyword.bpshort}} features. 
 
 But what is provisioning and configuration management?
 

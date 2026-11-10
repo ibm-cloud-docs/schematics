@@ -2,9 +2,9 @@
 
 copyright:
   years: 2024
-lastupdated: "2025-01-17"
+lastupdated: "2026-11-10"
 
-keywords:
+keywords: ibm cloud schematics, data portability, export customer content
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding data portability for {{site.data.keyword.bpshort}}
+# Understanding data portability in {{site.data.keyword.bplong_notm}}
 {: #data-portability}
 
-Data portability involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
+Learn how to export your {{site.data.keyword.bplong_notm}} customer content and configuration so that you can run similar workloads on other providers or on-premises.
 {: shortdesc}
+
+Data portability involves a set of tools and procedures that enable customers to export the digital artifacts that are needed to implement similar workload and data processing on different service providers or on-premises software. It includes procedures for copying and storing the service customer content, including the related configuration that is used by the service to store and process the data, on the customer's own location.
 
 ## Responsibilities
 {: #data-portability-responsibilities}

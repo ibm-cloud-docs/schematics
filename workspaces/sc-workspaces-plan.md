@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics
+keywords: schematics workspaces, workspaces, schematics, ibm cloud schematics, workspace plan, terraform plan job
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Running a workspace plan
+# Running a plan on a {{site.data.keyword.bpshort}} workspace before you deploy
 {: #sch-plan-wks}
 
-A workspace plan, performs a Terraform plan to determine the {{site.data.keyword.cloud}} resources that are created, modified or deleted on any subsequent workspace apply operation. Run the {{site.data.keyword.bpshort}} plan job against your workspace. You can use the plan summary logs to verify any resource changes before the template is applied.
+Run a plan job on your {{site.data.keyword.bplong_notm}} workspace to preview the {{site.data.keyword.cloud_notm}} resources that a workspace apply creates, modifies, or deletes.
 {: shortdesc}
+
+A workspace plan, performs a Terraform plan to determine the {{site.data.keyword.cloud}} resources that are created, modified or deleted on any subsequent workspace apply operation. Run the {{site.data.keyword.bpshort}} plan job against your workspace. You can use the plan summary logs to verify any resource changes before the template is applied.
 
 {{site.data.keyword.bplong_notm}} is deprecating older versions of Terraform and introducing support for newer Terraform version. For more information, see the [Schematics Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase) and the [Deprecation Schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).
 {: deprecated}

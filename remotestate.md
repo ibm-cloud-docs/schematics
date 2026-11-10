@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-04-07"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: about schematics, schematics overview, infrastructure as code, iac, differences schematics and terraform, schematics vs terraform, how does schematics work, schematics benefits, why use schematics, terraform template, schematics workspace
+keywords: about schematics, schematics overview, infrastructure as code, iac, differences schematics and terraform, schematics vs terraform, how does schematics work, schematics benefits, why use schematics, terraform template, schematics workspace, ibm cloud schematics, remote state, cross-workspace access, dynamic inventory
 
 subcollection: schematics
 
@@ -12,8 +12,11 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Remote state and cross-workspace access
+# Sharing remote state and access across {{site.data.keyword.bpshort}} workspaces
 {: #remote-state}
+
+Share resource information between {{site.data.keyword.bplong_notm}} workspaces by using remote state data sources, and pass it to actions as a dynamic Ansible inventory.
+{: shortdesc}
 
 {{site.data.keyword.cloud}} provides built in [remote-state](https://developer.hashicorp.com/terraform/language/state/remote){: external} management for Terraform. Terraform state files are automatically preserved between runs and are accessible by {{site.data.keyword.cloud}} commands and operations. {{site.data.keyword.cloud}} remote-state management enables team work and workspace shared operations, with built in state locking preventing concurrent operations against the same state file.
 
@@ -21,7 +24,6 @@ The built in workspace remote-state management supports a number of {{site.data.
 
 - The sharing of resource information between workspaces. This allows your infrastructure to be broken down into smaller components, with read-only resource information passed between environments using {{site.data.keyword.bpshort}} remote-state data sources. Discrete environments linked by data sources allows responsibility for different elements of infrastructure to be delegated to different teams with information shared between workspaces as read-only resources. 
 - Integration of workspace and action operations with [Actions](/docs/schematics?topic=schematics-action-working). Workspace resource information can be directly passed as an Ansible [dynamic inventory](/docs/schematics?topic=schematics-inventories-setup#dynamic-inv) without the need for manual host inventory creation or use of inventory scripts.
-{: shortdesc}
 
 ## Accessing workspace state and outputs
 {: #data-sources}

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics, schematics action delete, delete schematics actions, delete ansible playbooks, delete action,
+keywords: schematics, schematics action delete, delete schematics actions, delete ansible playbooks, delete action, ibm cloud schematics, ansible playbook
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deleting {{site.data.keyword.bpshort}} action
+# Deleting a {{site.data.keyword.bpshort}} action and its Ansible playbook data
 {: #delete-ansible-actions}
 
-If you no longer need your {{site.data.keyword.bpshort}} action, you can delete it. Deleting an action removes the Ansible playbook and your action data. However, any configurations applied to your target host by using the action are not removed.
+Delete a {{site.data.keyword.bplong_notm}} action that you no longer need to remove its Ansible playbook and action data. Configurations on target hosts are not removed.
 {: shortdesc}
 
 ## Deleting an action by using Console

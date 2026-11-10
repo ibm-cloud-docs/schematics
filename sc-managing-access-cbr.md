@@ -4,7 +4,7 @@ copyright:
   years: 2023
 lastupdated: "2023-01-05"
 
-keywords: context-based restrictions, access allowlist, network security
+keywords: context-based restrictions, access allowlist, network security, ibm cloud schematics, cbr rules, network zones
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Protecting {{site.data.keyword.bpshort}} services with context-based restrictions
+# Protecting {{site.data.keyword.bpshort}} with context-based restrictions
 {: #access-control-cbr}
 
-Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud}} resources based on the context of access requests. Access to {{site.data.keyword.bpshort}} services can be controlled using [context-based restrictions (CBR)](https://cloud.ibm.com/context-based-restrictions/overview){: external} and Identity and Access Management (IAM) policies. 
+Control access to {{site.data.keyword.bplong_notm}} by using context-based restrictions (CBR) rules and IAM policies that limit access based on the context of each request.
 {: shortdesc}
+
+Context-based restrictions give account owners and administrators the ability to define and enforce access restrictions for {{site.data.keyword.cloud}} resources based on the context of access requests. Access to {{site.data.keyword.bpshort}} services can be controlled using [context-based restrictions (CBR)](https://cloud.ibm.com/context-based-restrictions/overview){: external} and Identity and Access Management (IAM) policies. 
 
 ## Managing CBR settings
 {: #manage-cbr-settings}

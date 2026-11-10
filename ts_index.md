@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-04-23"
+lastupdated: "2026-11-10"
 
-keywords: schematics help, schematics support, schematics troubleshooting, schematics errors, schematics slack
+keywords: schematics help, schematics support, schematics troubleshooting, schematics errors, schematics slack, ibm cloud schematics, get help, support case, slack community
 
 subcollection: schematics
 
@@ -12,13 +12,15 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support
+# Getting help and support for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}
 {: #schematics-help}
+
+Get help with {{site.data.keyword.bplong_notm}} by joining the community in Slack, asking questions in a forum, or opening an {{site.data.keyword.cloud_notm}} support case with IBM support.
+{: shortdesc}
 {: help}
 {: support}
 
 If you have problems or questions about {{site.data.keyword.bplong_notm}}, you can get help by joining the {{site.data.keyword.bpshort}} community in Slack, asking questions through a forum, or opening an {{site.data.keyword.cloud}} support case.
-{: shortdesc}
 
 * Review the [FAQs](/docs/schematics?topic=schematics-workspaces-faq) in the product documentation.
 * Review the [troubleshooting](/docs/schematics?topic=schematics-wks-create-api) documentation to troubleshoot and resolve common issues.

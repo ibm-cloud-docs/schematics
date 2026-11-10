@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-01-19"
+lastupdated: "2026-11-10"
 
-keywords: schematics faqs, infrastructure as code, iac, schematics actions faq, action faq,
+keywords: schematics faqs, infrastructure as code, iac, schematics actions faq, action faq, ibm cloud schematics, ansible faq, actions faq
 
 subcollection: schematics
 
@@ -14,10 +14,10 @@ content-type: faq
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Ansible
+# Ansible and actions FAQs for {{site.data.keyword.cloud_notm}} {{site.data.keyword.bpshort}}
 {: #actions-faq}
 
-Answers to common questions about the {{site.data.keyword.bplong_notm}} actions are classified into following section.
+Find answers to common questions about {{site.data.keyword.bplong_notm}} actions and Ansible, grouped into sections to help you quickly find what you need.
 {: shortdesc}
 
 ## Are Classic VSIs supported for use with actions?

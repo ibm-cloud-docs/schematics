@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-06-17"
+lastupdated: "2026-11-10"
 
-keywords: migrating terraform version, terraform version migration for schematics 
+keywords: migrating terraform version, terraform version migration for schematics, ibm cloud schematics, upgrade terraform version, terraform version deprecation
 
 subcollection: schematics
 
@@ -12,11 +12,13 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Upgrading to a new Terraform version
+# Upgrading a {{site.data.keyword.bpshort}} workspace to a new Terraform version
 {: #migrating-terraform-version}
 
-The open source IaC tools that are used by {{site.data.keyword.bpshort}} evolve, with new versions of Terraform and Helm, and the supporting Terraform providers. Over time it is necessary for long lived workspace environments to be upgraded to utilize the latest version of Terraform as older versions are deprecated and go out of support.
+Upgrade your {{site.data.keyword.bplong_notm}} workspaces to a supported Terraform version, because older versions are deprecated and go out of support over time.
 {: shortdesc}
+
+The open source IaC tools that are used by {{site.data.keyword.bpshort}} evolve, with new versions of Terraform and Helm, and the supporting Terraform providers. Over time it is necessary for long lived workspace environments to be upgraded to utilize the latest version of Terraform as older versions are deprecated and go out of support.
 
 All {{site.data.keyword.bpshort}} users are encourage to regularly upgrade to the latest Terraform version to ensure continuity of operations and support. {{site.data.keyword.bpshort}} follows the Hashicorp support model for Terraform releases and deprecates versions to the in line with Hashicorp.
 

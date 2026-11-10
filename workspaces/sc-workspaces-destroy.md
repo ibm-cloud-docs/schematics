@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-07-07"
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics, destroy workspace
+keywords: schematics workspaces, workspaces, schematics, destroy workspace, ibm cloud schematics, destroy workspace resources, terraform destroy
 
 subcollection: schematics
 
@@ -12,10 +12,10 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Destroying workspace resources
+# Destroying {{site.data.keyword.cloud_notm}} resources in a {{site.data.keyword.bpshort}} workspace
 {: #sch-destroy-wks}
 
-Remove the {{site.data.keyword.cloud}} resources that you provisioned with your {{site.data.keyword.bpshort}} workspace, even if these resources are active.
+Destroy the {{site.data.keyword.cloud_notm}} resources that you provisioned with your {{site.data.keyword.bplong_notm}} workspace by using the console, CLI, or API, even when resources are active.
 {: shortdesc}
 
 {{site.data.keyword.bplong_notm}} is deprecating older versions of Terraform and introducing support for newer Terraform version. For more information, see the [Schematics Terraform deprecation lifecycle](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-phase) and the [Deprecation Schedule](/docs/schematics?topic=schematics-deprecate-tf-version#deprecate-timeline).

@@ -2,9 +2,9 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-03-03"
+lastupdated: "2026-11-10"
 
-keywords: schematics workspaces, workspaces, schematics
+keywords: schematics workspaces, workspaces, schematics, ibm cloud schematics, terraform, infrastructure as code
 
 subcollection: schematics
 
@@ -12,13 +12,15 @@ subcollection: schematics
 
 {{site.data.keyword.attribute-definition-list}}
 
-# {{site.data.keyword.bpshort}} workspaces
+# Understanding {{site.data.keyword.bpshort}} workspaces and Terraform
 {: #sc-workspaces}
+
+Learn how {{site.data.keyword.bplong_notm}} workspaces use Terraform and Infrastructure as Code to specify, provision, and manage your {{site.data.keyword.cloud_notm}} resources and services.
+{: shortdesc}
 
 {{site.data.keyword.bpshort}} workspaces delivers Terraform as a service capabilities to automate the [provisioning and configuration management](/docs/schematics?topic=schematics-schematics-open-projects) of your Cloud resources, and rapidly build, duplicate, and scale complex, multitiered cloud environments.
 
 [Terraform](https://developer.hashicorp.com/terraform){: external} is an open source project that allows you to specify your cloud infrastructure resources and services as code. It applies the concept of [Infrastructure as Code (IaC)](/docs/schematics?topic=schematics-infrastructure-as-code), using code to manage and provision infrastructure (networks, virtual machines, load-balancers, clusters, services and connection topology) in a descriptive model instead of manual processes.
-{: shortdesc}
 
 With Terraform, configuration files define your infrastructure, which also makes it easier to edit, share, and reuse configurations. By codifying your infrastructure, you provision the same environment every time avoiding undocumented, ad hoc configuration changes.
 

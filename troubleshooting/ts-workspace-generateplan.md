@@ -1,10 +1,10 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-01-17"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
-keywords: schematics, generate plan, schematics workspace generate plan
+keywords: schematics, generate plan, schematics workspace generate plan, ibm cloud schematics, kubernetes namespaces, connection refused, troubleshooting generate plan
 
 subcollection: schematics
 content-type: troubleshoot
@@ -13,8 +13,11 @@ content-type: troubleshoot
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Why does the Terraform script that contains the Kubernetes cluster namespaces fails as connection refused?
+# Why does Generate Plan fail with connection refused?
 {: #wks-connection-refuse}
+
+Troubleshoot the connection refused error that occurs when you generate a plan for a Terraform template that contains Kubernetes cluster namespaces.
+{: shortdesc}
 
 When you `Generate Plan` for the Terraform script that contains cluster, used to work properly three months ago, but now the same Terraform script gets the following error.
 {: tsSymptoms}
