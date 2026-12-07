@@ -108,7 +108,6 @@ For more information, see [troubleshooting section](/docs/schematics?topic=schem
    Content-Type: application/json
    Authorization: <auth_token>
    Cache-Control: no-cache
-   Postman-Token: 420968d1-2874-2b40-d278-edc59b526eb0
 
    {
       "name":"testwspace03jan",

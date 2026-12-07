@@ -160,7 +160,6 @@ For more information about FAQ, see [troubleshooting section](/docs/schematics?t
 	Content-Type: application/json
 	Authorization: <auth-token>
 	Cache-Control: no-cache
-	Postman-Token: 77ef7f05-7290-0b60-781c-f8c147c78ed2
 
 	{
 		"name": "testworkspacejanATTest",

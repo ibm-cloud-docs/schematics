@@ -110,7 +110,6 @@ For more information, see [troubleshooting section](/docs/schematics?topic=schem
     Content-Type: application/json
     Authorization: <auth_token>
     Cache-Control: no-cache
-    Postman-Token: b30e81a0-ae99-978c-c7e3-664371ddd1ea
     ```
     {: codeblock}
 

@@ -158,7 +158,6 @@ For more information about FAQ, see [troubleshooting section](/docs/schematics?t
 	Content-Type: application/json
 	Authorization: <auth-token>
 	Cache-Control: no-cache
-	Postman-Token: bdc869fd-dc7c-06a6-5e99-4de6e3aa7dd9
 
 	{
 		"name": "testwspace31jan",
