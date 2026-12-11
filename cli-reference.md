@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-10-16"
+lastupdated: "2026-12-11"
 
 keywords: schematics command-line reference, schematics commands, schematics command-line, schematics reference, command-line
 
@@ -3231,6 +3231,8 @@ Find a summary of changes for each version of {{site.data.keyword.bpshort}} CLI 
 
 | Version | Release date | Changes |
 | ----- | ------- | -------------- |
+| 1.12.34 | 10 December 2026 | {{site.data.keyword.bpshort}} CLI plugin adds support for nested subcommands and namespaces in plug-in metadata. Fixes metadata validation errors reported by the `ibmcloud plugin validate` command. |
+| 1.12.33 | 30 October 2026 | {{site.data.keyword.bpshort}} CLI plugin updates the `output` and `state list` command JSON responses from an array to an object structure to align with API standards. Addresses security vulnerabilities by updating Go dependencies. |
 | 1.12.32 | 7 April 2026 | {{site.data.keyword.bpshort}} CLI plugin fixes an issue where the workspace pull latest command reset the template branch and folder. Includes security fixes for Prisma vulnerabilities. |
 | 1.12.31 | 24 March 2026 | {{site.data.keyword.bpshort}} CLI plugin updates the minimum required CLI version to 2.0.0, adds deprecation warnings for HPCS (KYOK), and fixes a nil pointer issue for the Chennai (in-che) region. |
 | 1.12.30 | 16 February 2026| {{site.data.keyword.bpshort}} CLI plugin supports targeting the Chennai (in-che) region. |
